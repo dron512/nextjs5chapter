@@ -1,0 +1,1175 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>하루만에 배우는 NEXTJS</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f8f9f7;color:#192b2b;font:18px/1.75 "Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}.bar{background:#133a36;color:white;padding:16px max(5vw,20px);font-size:21px;font-weight:750}.bar span{color:#abdbbd}nav{display:flex;position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid #d3ded6;padding:0 max(5vw,16px);overflow:auto}nav a{white-space:nowrap;text-decoration:none;color:#465954;padding:13px 19px;border-bottom:3px solid transparent;font-weight:bold;font-size:16px}nav a[aria-current]{color:#13563d;border-color:#21794f;background:#edf6ef}.layout{max-width:1250px;margin:auto;padding:42px 5vw 90px;display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:50px}article{min-width:0}header{border-bottom:2px solid #26443a;padding-bottom:22px}small,aside strong{color:#256045;font-weight:750}h1,h2,h3,h4{line-height:1.38;letter-spacing:-.035em}h1{font-size:clamp(32px,4vw,54px);margin:6px 0}h2{font-size:30px;margin:54px 0 16px;scroll-margin-top:84px}h3{font-size:23px;margin-top:34px}h4{font-size:20px}aside{position:sticky;top:84px;align-self:start;border-left:1px solid #c4d1c8;padding-left:18px;font-size:14px;max-height:75vh;overflow:auto}aside a{display:block;margin:11px 0;color:#445b51;text-decoration:none}a{color:#126145}a:hover{text-decoration:underline}li{margin:5px 0}li::marker{color:#466656}code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9em;background:#e8efe9;border-radius:4px;padding:2px 5px}pre{background:#192c2b;color:#eef8f1;padding:20px 24px;border-radius:9px;overflow:auto;line-height:1.6;tab-size:2}pre code{font-size:16px;background:transparent;padding:0}details{padding:12px 18px;border:1px solid #cad9cb;background:#f0f5ee;border-radius:6px;margin:16px 0}summary{cursor:pointer;font-weight:650}.table{overflow:auto}table{border-collapse:collapse;background:white;font-size:16px;width:100%}th,td{padding:9px 12px;border:1px solid #d4ded7;text-align:left}th{background:#e7eee7}input{accent-color:#176846}@media(max-width:850px){.layout{display:block;padding:26px 20px 65px}aside{display:none}nav{padding:0}nav a{padding:12px 10px;font-size:14px}body{font-size:17px}}[hidden]{display:none}
+</style><body><div class="bar">하루만에 배우는 <span>NEXTJS</span></div><nav aria-label="챕터 선택"><a href="#overview">강의 개요</a><a href="#chapter-1" aria-current="page">1챕터</a><a href="#chapter-2">2챕터</a><a href="#chapter-3">3챕터</a><a href="#chapter-4">4챕터</a><a href="#chapter-5">5챕터</a></nav><main><section id="overview" hidden><div class="layout"><article><header><h1>강의 개요</h1></header><h2 id="overview-s1">1. 강의 개요</h2>
+<div class="table"><table><tr><th>구분</th><th>내용</th></tr><tr><td>강의명</td><td>Next.js를 활용한 웹 프론트엔드 개발</td></tr><tr><td>강사명</td><td>박명회</td></tr><tr><td>강의 기간</td><td>2027. 01. 04.(월) ~ 01. 08.(금)</td></tr><tr><td>강의 시수</td><td>총 24차시</td></tr><tr><td>교육 대상</td><td>JavaScript 및 React 입문자</td></tr><tr><td>개발 환경</td><td>VS Code, Node.js, Next.js</td></tr></table></div>
+<h2 id="overview-s2">2. 코스 개요</h2>
+<p>JavaScript와 React를 접해 본 학생들이 기초를 다시 익힐 수 있도록 배열과 객체, 메서드 호출, 화살표 함수, map과 filter부터 단계적으로 학습한다. Next.js 프로젝트에서 JSX, props, useState, 페이지 구성과 컴포넌트 재사용을 실습한다.</p>
+<p>App Router를 활용한 페이지 이동, 사용자 이벤트 및 입력 폼 처리, 메모 등록·삭제·검색을 구현한다. 이후 async/await와 fetch로 외부 API 데이터를 가져와 목록과 상세 화면에 표시하고 CSS Modules와 Tailwind CSS로 반응형 화면을 구성한다.</p>
+<p>매 교시는 함께 예제를 작성하고 스스로 주어진 문제를 해결하는 실습 중심으로 진행한다. 마지막 날에는 학습한 내용을 활용해 토이 프로젝트를 완성하고 발표한다.</p>
+<h2 id="overview-s3">3. 차시별 강의 계획</h2>
+<div class="table"><table><tr><th>일자</th><th>차시</th><th>강의 주제</th><th>강의 내용</th></tr><tr><td>1/4(월)</td><td>1</td><td>배열과 객체</td><td>배열 생성, 인덱스, length, push(), 객체의 속성 접근, 객체 배열</td></tr><tr><td>1/4(월)</td><td>2</td><td>메서드 호출</td><td>점과 괄호, 메서드에 값 전달, 배열·문자열 includes(), true/false</td></tr><tr><td>1/4(월)</td><td>3</td><td>화살표 함수, map, filter</td><td>화살표 함수 호출, 함수 전달, 숫자 배열 변환, 조건에 맞는 항목 선택</td></tr><tr><td>1/5(화)</td><td>4</td><td>JSX와 React 컴포넌트</td><td>create-next-app, JSX 태그, 변수 출력, 컴포넌트의 기본 형태</td></tr><tr><td>1/5(화)</td><td>5</td><td>props와 컴포넌트 재사용</td><td>props를 이용한 데이터 전달, 재사용 가능한 컴포넌트</td></tr><tr><td>1/5(화)</td><td>6</td><td>useState와 버튼 이벤트</td><td>useState, onClick, 상태 변경 후 화면 갱신</td></tr><tr><td>1/5(화)</td><td>7</td><td>Next.js 페이지와 레이아웃</td><td>app 폴더, page.js와 layout.js, children</td></tr><tr><td>1/5(화)</td><td>8</td><td>map과 Todo 리스트</td><td>객체 배열의 리스트 렌더링, key 속성, length</td></tr><tr><td>1/5(화)</td><td>9</td><td>컴포넌트 분리와 완료 표시</td><td>TodoList.js, props로 배열 전달, 삼항 연산자</td></tr><tr><td>1/6(수)</td><td>10</td><td>파일 기반 라우팅</td><td>app 폴더의 page.js, 주소와 폴더의 관계, 중첩 라우팅</td></tr><tr><td>1/6(수)</td><td>11</td><td>Link와 동적 라우팅</td><td>Link의 href, 동적 폴더 <code>[id]</code>, params에서 id 가져오기</td></tr><tr><td>1/6(수)</td><td>12</td><td>공통 메뉴와 useRouter</td><td>layout.js 공통 내비게이션, useRouter(), router.push(), onClick</td></tr><tr><td>1/6(수)</td><td>13</td><td>onChange와 입력값 관리</td><td>useState, <a href="http://event.target">event.target</a>.value, 입력값 변경과 미리보기</td></tr><tr><td>1/6(수)</td><td>14</td><td>onSubmit과 메모 등록·삭제</td><td>폼 제출, preventDefault(), 공백 검사, 스프레드 연산자, map과 filter, 삭제 버튼</td></tr><tr><td>1/6(수)</td><td>15</td><td>메모 검색과 조건부 렌더링</td><td>includes(), filter(), map(), 검색 결과 개수, 조건부 렌더링</td></tr><tr><td>1/7(목)</td><td>16</td><td>동기·비동기 처리와 async/await</td><td>setTimeout(), Promise, async/await, 실행 순서 확인</td></tr><tr><td>1/7(목)</td><td>17</td><td>fetch와 JSON 데이터 처리</td><td>외부 API 요청, 응답 성공 확인, response.json(), slice(), map()</td></tr><tr><td>1/7(목)</td><td>18</td><td>상세 페이지와 로딩·오류 처리</td><td>동적 라우팅과 API 요청, Server Component와 Client Component, loading.js, error.js</td></tr><tr><td>1/7(목)</td><td>19</td><td>CSS Modules</td><td>CSS 파일 import, className, 여백·테두리·배경·글자 스타일</td></tr><tr><td>1/7(목)</td><td>20</td><td>Tailwind CSS와 Flexbox</td><td>유틸리티 클래스, 글자·색상·여백, Flexbox와 정렬</td></tr><tr><td>1/7(목)</td><td>21</td><td>Grid와 반응형 UI</td><td>PostCard 컴포넌트 분리, props, Grid, 반응형 클래스</td></tr><tr><td>1/8(금)</td><td>22</td><td>프로젝트 주제 선정과 목록 만들기</td><td>팀별 주제·역할 선정, 객체 배열, useState, map, ItemList 컴포넌트 분리</td></tr><tr><td>1/8(금)</td><td>23</td><td>등록·검색·삭제 기능 구현</td><td>onSubmit, 입력값 검증, 상태 변경, filter와 includes, id 기반 삭제</td></tr><tr><td>1/8(금)</td><td>24</td><td>화면 꾸미기와 결과 발표</td><td>소개 페이지와 Link, Tailwind CSS, 반응형 카드, 기능 점검</td></tr></table></div>
+<h2 id="overview-s4">4. 세부 강의 내용</h2>
+<h3>1챕터 · JavaScript 기초 복습과 실습 (3차시)</h3>
+<p><b>실습 환경</b> <code>wintercamp/day01</code>에서 JavaScript 파일을 작성하고 Node.js로 실행</p>
+<p><b>1차시 · 배열과 객체</b></p>
+<ul><li>학습 내용 · 배열 생성, 인덱스, length, push(), 객체의 속성 접근, 객체 배열</li><li>실습 · 간식 목록 예제, 준비물 목록 만들기</li></ul>
+<p><b>2차시 · 메서드 호출</b></p>
+<ul><li>학습 내용 · 점과 괄호, 메서드에 값 전달, 배열·문자열 includes(), true/false</li><li>실습 · 준비물 추가 및 검색, 책 제목 검색하기</li></ul>
+<p><b>3차시 · 화살표 함수, map, filter</b></p>
+<ul><li>학습 내용 · 화살표 함수 호출, 함수 전달, 숫자 배열 변환, 조건에 맞는 항목 선택</li><li>실습 · 점수 배열 가공, 동아리 학생 명단 검색</li></ul>
+<p><b>선택 활동</b> 스프레드 연산자와 구조분해할당을 활용한 학생 명단 확장</p>
+<h3>2챕터 · React 기초와 Next.js 첫 화면 (6차시)</h3>
+<p><b>실습 환경</b> <code>wintercamp/day02/club-app</code> 프로젝트 생성</p>
+<p><b>4차시 · JSX와 React 컴포넌트</b></p>
+<ul><li>학습 내용 · create-next-app, JSX 태그, 변수 출력, 컴포넌트의 기본 형태</li><li>실습 · 캠프 첫 화면 만들기, 자기소개와 관심 동아리 표시</li></ul>
+<p><b>5차시 · props와 컴포넌트 재사용</b></p>
+<ul><li>학습 내용 · props를 이용한 데이터 전달, 재사용 가능한 컴포넌트</li><li>실습 · 프로필 카드 만들기, 카드 추가 및 소개 문장 표시</li></ul>
+<p><b>6차시 · useState와 버튼 이벤트</b></p>
+<ul><li>학습 내용 · useState, onClick, 상태 변경 후 화면 갱신</li><li>실습 · 클릭 카운터, 2씩 증가 및 초기화 버튼</li></ul>
+<p><b>7차시 · Next.js 페이지와 레이아웃</b></p>
+<ul><li>학습 내용 · app 폴더, page.js와 layout.js, children</li><li>실습 · 공통 제목과 하단 안내 표시</li></ul>
+<p><b>8차시 · map과 Todo 리스트</b></p>
+<ul><li>학습 내용 · 객체 배열의 리스트 렌더링, key 속성, length</li><li>실습 · 할 일 목록 표시, 항목 추가 및 개수 표시</li></ul>
+<p><b>9차시 · 컴포넌트 분리와 완료 표시</b></p>
+<ul><li>학습 내용 · TodoList.js, props로 배열 전달, 삼항 연산자</li><li>실습 · 할 일 목록 분리, 완료 상태 및 문구 표시</li></ul>
+<h3>3챕터 · Next.js 라우팅과 사용자 이벤트 처리 (6차시)</h3>
+<p><b>실습 환경</b> <code>wintercamp/day03/memo-app</code> 프로젝트 생성</p>
+<p><b>10차시 · 파일 기반 라우팅</b></p>
+<ul><li>학습 내용 · app 폴더의 page.js, 주소와 폴더의 관계, 중첩 라우팅</li><li>실습 · 메인·소개·도움말·FAQ 페이지 만들기</li></ul>
+<p><b>11차시 · Link와 동적 라우팅</b></p>
+<ul><li>학습 내용 · Link의 href, 동적 폴더 <code>[id]</code>, params에서 id 가져오기</li><li>실습 · 메모 목록과 상세 화면 연결, 상세 번호 표시</li></ul>
+<p><b>12차시 · 공통 메뉴와 useRouter</b></p>
+<ul><li>학습 내용 · layout.js 공통 내비게이션, useRouter(), router.push(), onClick</li><li>실습 · 공통 메뉴와 페이지 이동 버튼 만들기</li></ul>
+<p><b>13차시 · onChange와 입력값 관리</b></p>
+<ul><li>학습 내용 · useState, <a href="http://event.target">event.target</a>.value, 입력값 변경과 미리보기</li><li>실습 · 입력 내용 및 글자 수 표시, 지우기 버튼</li></ul>
+<p><b>14차시 · onSubmit과 메모 등록·삭제</b></p>
+<ul><li>학습 내용 · 폼 제출, preventDefault(), 공백 검사, 스프레드 연산자, map과 filter, 삭제 버튼</li><li>실습 · 메모 등록, 입력창 초기화 및 삭제 기능</li></ul>
+<p><b>15차시 · 메모 검색과 조건부 렌더링</b></p>
+<ul><li>학습 내용 · includes(), filter(), map(), 검색 결과 개수, 조건부 렌더링</li><li>실습 · 메모 검색, 등록 및 검색 화면 메뉴 연결, 결과 없음 안내</li></ul>
+<h3>4챕터 · API 데이터 가져오기와 스타일링 (6차시)</h3>
+<p><b>실습 환경</b> <code>wintercamp/day04</code>에서 비동기 JavaScript 예제를 실행한 뒤 <code>posts-app</code> 프로젝트 생성</p>
+<p><b>16차시 · 동기·비동기 처리와 async/await</b></p>
+<ul><li>학습 내용 · setTimeout(), Promise, async/await, 실행 순서 확인</li><li>실습 · 사과·음료 주문 예제로 비동기 실행 순서 비교</li></ul>
+<p><b>17차시 · fetch와 JSON 데이터 처리</b></p>
+<ul><li>학습 내용 · 외부 API 요청, 응답 성공 확인, response.json(), slice(), map()</li><li>실습 · JSONPlaceholder의 게시글 한 개 조회 및 목록 화면 만들기</li></ul>
+<p><b>18차시 · 상세 페이지와 로딩·오류 처리</b></p>
+<ul><li>학습 내용 · 동적 라우팅과 API 요청, Server Component와 Client Component, loading.js, error.js</li><li>실습 · 게시글 상세, 좋아요 버튼, 로딩 및 오류 화면 구현</li></ul>
+<p><b>19차시 · CSS Modules</b></p>
+<ul><li>학습 내용 · CSS 파일 import, className, 여백·테두리·배경·글자 스타일</li><li>실습 · 게시글 상세 카드 디자인 개선</li></ul>
+<p><b>20차시 · Tailwind CSS와 Flexbox</b></p>
+<ul><li>학습 내용 · 유틸리티 클래스, 글자·색상·여백, Flexbox와 정렬</li><li>실습 · 게시글 카드 목록과 제목·개수 나란히 배치</li></ul>
+<p><b>21차시 · Grid와 반응형 UI</b></p>
+<ul><li>학습 내용 · PostCard 컴포넌트 분리, props, Grid, 반응형 클래스</li><li>실습 · 화면 너비에 따라 1·2·3열 카드 배치, 공통 디자인 변경</li></ul>
+<h3>5챕터 · 토이 프로젝트 구현 및 발표 (3차시)</h3>
+<p><b>실습 환경</b> <code>wintercamp/day05/toy-project</code> 프로젝트 생성</p>
+<p><b>22차시 · 프로젝트 주제 선정과 목록 만들기</b></p>
+<ul><li>학습 내용 · 팀별 주제·역할 선정, 객체 배열, useState, map, ItemList 컴포넌트 분리</li><li>실습 · 기본 프로젝트 생성 및 주제별 데이터 목록 구현</li></ul>
+<p><b>23차시 · 등록·검색·삭제 기능 구현</b></p>
+<ul><li>학습 내용 · onSubmit, 입력값 검증, 상태 변경, filter와 includes, id 기반 삭제</li><li>실습 · 선택한 주제에 필요한 기능 2가지 이상 구현</li></ul>
+<p><b>24차시 · 화면 꾸미기와 결과 발표</b></p>
+<ul><li>학습 내용 · 소개 페이지와 Link, Tailwind CSS, 반응형 카드, 기능 점검</li><li>실습 · 팀별 디자인 개선, 결과물 실행 시연 및 코드 설명, 피드백</li></ul>
+<p><b>프로젝트 주제 예시</b></p>
+<div class="table"><table><tr><th>프로젝트</th><th>주요 기능</th></tr><tr><td>할 일 관리</td><td>등록, 삭제, 완료 표시</td></tr><tr><td>메모 관리</td><td>등록, 삭제, 검색</td></tr><tr><td>도서 검색</td><td>목록, 제목 검색, 상세 조회</td></tr><tr><td>상품 목록</td><td>목록, 상품 검색, 상세 조회</td></tr><tr><td>학생 관리</td><td>등록, 목록, 상세 조회</td></tr></table></div>
+<h2 id="overview-s5">5. 최종 학습 목표</h2>
+<ul><li>배열과 객체를 활용하고 메서드를 호출할 수 있다.</li><li>화살표 함수, map, filter를 이용해 데이터를 가공할 수 있다.</li><li>React 컴포넌트, props, useState를 활용할 수 있다.</li><li>Next.js 프로젝트를 생성하고 page.js와 layout.js의 역할을 이해할 수 있다.</li><li>App Router, Link, useRouter를 활용해 여러 페이지를 구성할 수 있다.</li><li>사용자 이벤트와 입력 폼을 처리하고 등록·삭제·검색 기능을 구현할 수 있다.</li><li>async/await와 fetch로 외부 API 데이터를 가져와 화면에 표시할 수 있다.</li><li>Server Component와 Client Component의 역할을 이해하고 로딩·오류 화면을 구현할 수 있다.</li><li>CSS Modules와 Tailwind CSS를 활용해 반응형 화면을 구현할 수 있다.</li><li>간단한 웹 애플리케이션을 구현하고 실행 결과와 코드의 역할을 설명할 수 있다.</li></ul>
+<p><a href="#chapter-1">1챕터 · JavaScript 기초 복습과 실습</a></p>
+<p><a href="#chapter-2">2챕터 · React 기초와 Next.js 첫 화면</a></p>
+<p><a href="#chapter-3">3챕터 · Next.js 라우팅과 사용자 이벤트 처리</a></p>
+<p><a href="#chapter-4">4챕터 · API 데이터 가져오기와 스타일링</a></p>
+<p><a href="#chapter-5">5챕터 · 토이 프로젝트 구현 및 발표</a></p></article><aside><strong>페이지 목차</strong><a href="#overview-s1">1. 강의 개요</a><a href="#overview-s2">2. 코스 개요</a><a href="#overview-s3">3. 차시별 강의 계획</a><a href="#overview-s4">4. 세부 강의 내용</a><a href="#overview-s5">5. 최종 학습 목표</a></aside></div></section>
+<section id="chapter-1"><div class="layout"><article><header><small>1챕터</small><h1>JavaScript 기초 복습과 실습</h1></header><h2 id="chapter-1-s1">오늘의 수업</h2>
+<ul><li><b>1교시 · 배열과 객체</b> — 목록에서 원하는 항목을 찾고, 객체에서 이름이나 가격을 꺼냅니다.</li><li><b>2교시 · 메서드 호출</b> — <code>push()</code>로 항목을 추가하고 <code>includes()</code>로 배열이나 글자에 원하는 값이 있는지 확인합니다.</li><li><b>3교시 · 화살표 함수, map, filter</b> — 숫자 하나를 함수에 넣어 보고, 배열의 값을 하나씩 바꾸거나 조건에 맞는 값만 남깁니다.</li></ul>
+<h2 id="chapter-1-s2">실습 준비 · wintercamp와 day01 폴더 만들기</h2>
+<ol start="1"><li>바탕화면에 <code>wintercamp</code> 폴더를 만드세요. <code>wintercamp</code> 안에 <b>1챕터 실습 폴더</b>인 <code>day01</code>을 만드세요. 2챕터에는 같은 <code>wintercamp</code> 안에 <code>day02</code>를 만들고, 3챕터부터도 수업 일자에 맞춰 <code>day03</code>, <code>day04</code>, <code>day05</code>를 만듭니다.</li><li>VS Code에서 <b>파일 → 폴더 열기</b>를 누르세요. <b>바탕화면 → wintercamp → day01</b> 순서로 들어가 <code>day01</code>을 선택한 뒤 <b>열기</b>를 누르세요. 왼쪽 탐색기에 <code>day01</code>이 표시되면 됐습니다.</li><li>왼쪽 <b>탐색기</b>에서 <code>day01</code> 폴더 옆의 <b>새 파일</b> 버튼을 눌러 <code>ex01.js</code>를 만드세요. 2교시와 3교시에도 같은 방법으로 아래 파일을 만듭니다.</li><li>아래 1교시 예제 코드를 <code>ex01.js</code>에 입력하고 저장하세요. 단축키는 Windows에서 <code>Ctrl + S</code>, Mac에서 <code>⌘ + S</code>입니다.</li><li>VS Code 위쪽 메뉴에서 <b>터미널 → 새 터미널</b>을 클릭하세요. 화면 아래에 <b>터미널</b>이 열립니다. Mac에서 <code>⌘ + J</code>를 누르면 아래쪽 패널을 열거나 닫을 수 있습니다. 패널이 열리면 <b>터미널</b> 탭을 선택하세요.</li><li><b>화면 아래 터미널</b>에서 입력 커서가 깜빡이는 줄을 클릭하세요. 예를 들어 1교시에는 <code>node ex01.js</code>를 입력하고 <code>Enter</code>를 누릅니다. 명령어는 코드 편집기가 아닌 터미널에 입력합니다.</li><li>명령을 입력한 줄 아래에서 실행 결과를 확인하세요. 코드를 수정했다면 파일을 먼저 저장한 뒤 같은 명령을 다시 실행하세요.</li></ol>
+<div class="table"><table><tr><th>교시</th><th>만들 파일</th><th>터미널 실행 명령</th></tr><tr><td>1교시</td><td><code>ex01.js</code></td><td><code>node ex01.js</code></td></tr><tr><td>2교시</td><td><code>ex02.js</code></td><td><code>node ex02.js</code></td></tr><tr><td>3교시</td><td><code>ex03.js</code></td><td><code>node ex03.js</code></td></tr></table></div>
+<p><b>실습하면서</b> 코드를 수정할 때마다 저장한 뒤 다시 실행하세요. <b>스스로 해 보기</b>에 들어가면 문제에 안내된 이름으로 새 파일을 만드세요.</p>
+<h2 id="chapter-1-s3">1교시 · 배열과 객체로 간식 목록 만들기</h2>
+<h3>같이 따라 해 보기 · 간식 담고 꺼내기</h3>
+<p><code>day01</code> 폴더의 <code>ex01.js</code>에 아래 코드를 작성하세요. 저장한 뒤 터미널에서 <code>node ex01.js</code>를 실행합니다.</p>
+<pre><code>const snacks = [&quot;쿠키&quot;, &quot;젤리&quot;, &quot;초콜릿&quot;];
+console.log(snacks);
+console.log(snacks[0]);
+console.log(snacks[1]);
+console.log(snacks.length);</code></pre>
+<ul><li><code>snacks</code>는 목록에 붙인 이름입니다. 대괄호 <code>[ ]</code> 안에 값을 넣고, 각 값은 쉼표로 구분합니다.</li><li><code>snacks[0]</code>은 첫 번째 간식인 <code>쿠키</code>, <code>snacks[1]</code>은 두 번째 간식인 <code>젤리</code>입니다. 이 위치 번호를 <b>인덱스</b>라고 합니다.</li><li><code>snacks.length</code>는 목록에 담긴 개수인 <code>3</code>입니다. 세 번째 간식을 꺼낼 때는 인덱스 <code>2</code>를 씁니다.</li></ul>
+<p><b>목록 끝에 추가하기</b> 아래 코드를 파일 끝에 이어 쓰고 다시 실행하세요.</p>
+<pre><code>snacks.push(&quot;사탕&quot;);
+console.log(snacks[3]);
+console.log(snacks.length);</code></pre>
+<p><code>push()</code>는 괄호 안의 값을 배열 맨 뒤에 넣습니다. 실행하기 전에 마지막 두 줄이 무엇을 출력할지 예상해 보세요. 확인한 뒤 <code>&quot;사탕&quot;</code>을 <code>&quot;과자&quot;</code>로 바꾸고 어떤 줄의 결과가 바뀌는지 살펴보세요.</p>
+<h4>객체로 관련 정보 묶기</h4>
+<p>아래 코드를 <code>ex01.js</code> 끝에 추가하세요. 배열은 여러 항목을 순서대로 담고, 객체는 한 항목의 여러 정보를 이름을 붙여 묶습니다.</p>
+<pre><code>const snack = { name: &quot;쿠키&quot;, price: 1000 };
+console.log(snack.name);
+console.log(snack.price);</code></pre>
+<p><code>{ }</code> 안의 <code>name</code>, <code>price</code>는 항목 이름입니다. <code>snack.name</code>을 읽으면 쿠키 이름이 나오고, <code>snack.price</code>를 읽으면 가격이 나옵니다.</p>
+<h4>배열에서 객체를 꺼내 필요한 값 읽기</h4>
+<pre><code>const menu = [
+  { name: &quot;쿠키&quot;, price: 1000 },
+  { name: &quot;젤리&quot;, price: 1500 }
+];
+console.log(menu[1]);
+console.log(menu[1].name);</code></pre>
+<p>파일 끝에 위 코드를 추가하세요. <code>menu[1]</code>은 둘째 메뉴의 객체 전체입니다. 뒤에 <code>.name</code>을 붙이면 그 객체에서 이름인 <code>젤리</code>만 나옵니다. 둘째 메뉴의 가격을 보려면 어느 항목 이름을 붙이면 될까요?</p>
+<h3>스스로 해 보기 · 준비물 목록 만들기</h3>
+<ol start="1"><li>VS Code 왼쪽 <b>탐색기</b>에서 <code>day01</code> 폴더 옆의 <b>새 파일</b> 버튼을 눌러 <code>practice01.js</code>를 만드세요.</li><li>아래 시작 코드를 넣고 빈칸 두 곳을 채우세요.</li><li>저장하고 터미널에 <code>node practice01.js</code>를 입력한 뒤 Enter를 누르세요.</li></ol>
+<pre><code>const supplies = [&quot;공책&quot;, &quot;연필&quot;, &quot;지우개&quot;];
+
+console.log(supplies[/* 빈칸 1 */]);
+supplies.push(&quot;빈칸 2&quot;);
+console.log(supplies);
+console.log(supplies.length);</code></pre>
+<ul><li><b>빈칸 1</b> 두 번째 준비물인 <code>연필</code>의 인덱스를 적으세요.</li><li><b>빈칸 2</b> 따옴표 안에 새 준비물 <code>자</code>를 적으세요.</li></ul>
+<p><b>성공 기준</b> 첫 줄에는 <code>연필</code>, 다음 줄에는 <code>공책</code>, <code>연필</code>, <code>지우개</code>, <code>자</code>가 담긴 배열, 마지막 줄에는 <code>4</code>가 나옵니다.</p>
+<details><summary>풀이 확인</summary>
+<pre><code>console.log(supplies[1]);
+supplies.push(&quot;자&quot;);</code></pre>
+</details>
+<h2 id="chapter-1-s4">2교시 · 메서드 호출로 목록과 글자 다루기</h2>
+<p>VS Code의 <code>day01</code> 폴더에 <code>ex02.js</code>를 만들고 이 교시의 코드를 작성하세요. 단계마다 저장하고 <code>node ex02.js</code>로 실행합니다.</p>
+<h3>같이 따라 해 보기 · 점과 괄호 읽기</h3>
+<h4>1. 배열의 기능 실행하기</h4>
+<pre><code>const supplies = [&quot;공책&quot;, &quot;연필&quot;];
+console.log(supplies.length);
+supplies.push(&quot;지우개&quot;);
+console.log(supplies);</code></pre>
+<p><code>supplies.length</code>는 배열에 몇 개가 들어 있는지 <b>읽습니다</b>. <code>supplies.push(&quot;지우개&quot;)</code>는 배열에 새 항목을 <b>추가하는 기능을 실행합니다</b>. <code>supplies</code>가 작업 대상, <code>push</code>가 실행할 메서드, <code>&quot;지우개&quot;</code>가 괄호 안에 넘기는 값입니다. 바깥에서 메서드를 실행하는 것을 <b>호출</b>이라고 합니다.</p>
+<h4>2. 결과를 돌려주는 메서드 호출하기</h4>
+<p>아래 코드를 파일 끝에 추가하세요.</p>
+<pre><code>const hasPencil = supplies.includes(&quot;연필&quot;);
+const hasRuler = supplies.includes(&quot;자&quot;);
+console.log(hasPencil);
+console.log(hasRuler);</code></pre>
+<p><code>includes()</code>는 괄호 안에 넣은 값이 있는지 확인합니다. 있으면 <code>true</code>, 없으면 <code>false</code>를 돌려줍니다. 첫 줄에서 오른쪽의 메서드가 먼저 실행되고, 돌아온 <code>true</code>가 <code>hasPencil</code>에 저장됩니다. <code>&quot;자&quot;</code>를 <code>&quot;지우개&quot;</code>로 바꿔 결과를 확인해 보세요.</p>
+<h4>3. 객체에서 꺼낸 글자에 메서드 쓰기</h4>
+<p>아래 코드도 파일 끝에 추가하세요.</p>
+<pre><code>const book = { title: &quot;우주 여행&quot;, pages: 120 };
+const title = book.title;
+console.log(title.includes(&quot;우주&quot;));
+console.log(book.title.includes(&quot;바다&quot;));</code></pre>
+<p><code>book.title</code>을 읽으면 글자 <code>&quot;우주 여행&quot;</code>이 나옵니다. 첫 출력은 그 글자에 <code>&quot;우주&quot;</code>가 포함되어 <code>true</code>입니다. 둘째 출력은 <code>book.title</code>로 글자를 꺼내자마자 <code>.includes(&quot;바다&quot;)</code>를 실행하므로 <code>false</code>입니다.</p>
+<h3>스스로 해 보기 · 책 제목 검색하기</h3>
+<ol start="1"><li>VS Code 왼쪽 <b>탐색기</b>에서 <code>day01</code> 폴더 옆의 <b>새 파일</b> 버튼을 눌러 <code>practice02.js</code>를 만드세요.</li><li>아래 코드를 넣고 <b>빈칸 두 곳</b>을 스스로 채워 보세요.</li></ol>
+<pre><code>const book = { title: &quot;바다 여행&quot;, pages: 90 };
+const keyword = &quot;바다&quot;;
+
+const title = book./* 빈칸 1 */;
+const found = title.includes(/* 빈칸 2 */);
+console.log(title);
+console.log(found);</code></pre>
+<ul><li>빈칸 1에는 책 제목을 꺼내는 항목 이름을 씁니다.</li><li>빈칸 2에는 검색어를 담고 있는 변수 이름을 씁니다.</li></ul>
+<p><b>실행하기</b> 저장한 뒤 터미널에서 <code>node practice02.js</code>를 입력하고 Enter를 누르세요.</p>
+<p><b>성공 기준</b> 첫 줄은 <code>바다 여행</code>, 둘째 줄은 <code>true</code>입니다. <code>keyword</code>를 <code>&quot;우주&quot;</code>로 바꾸고 다시 실행하면 둘째 줄이 <code>false</code>가 됩니다.</p>
+<details><summary>풀이 확인</summary>
+<pre><code>const title = book.title;
+const found = title.includes(keyword);</code></pre>
+</details>
+<h2 id="chapter-1-s5">3교시 · 조건에 맞는 학생 골라내기</h2>
+<p>오늘 만든 <code>day01</code> 폴더에 <code>ex03.js</code>를 만들고, 이 교시의 코드를 여기에 작성하세요. 저장한 뒤 터미널에서 <code>node ex03.js</code>로 실행합니다.</p>
+<h3>같이 따라 해 보기 · 화살표 함수 → map → filter</h3>
+<p><code>day01</code> 폴더의 <code>ex03.js</code>에 아래 예제를 순서대로 작성하세요. 단계마다 저장하고 터미널에서 <code>node ex03.js</code>를 실행합니다.</p>
+<h4>1. 화살표 함수 · 숫자 하나를 받아 계산하기</h4>
+<pre><code>const addTen = score =&gt; score + 10;
+console.log(addTen(40));</code></pre>
+<ul><li><code>addTen</code>은 함수에 붙인 이름입니다. 함수는 값을 받아 정해 둔 일을 합니다.</li><li><code>=&gt;</code> 왼쪽의 <code>score</code>는 들어온 숫자를 부르는 이름입니다. 오른쪽의 <code>score + 10</code>은 계산해서 돌려줄 값입니다.</li><li><code>addTen(40)</code>을 읽을 때는 괄호 안부터 보세요. <code>score</code>에 <code>40</code>이 들어가고, <code>40 + 10</code>을 계산해 <code>50</code>을 돌려줍니다. <code>console.log()</code>가 그 값을 보여 줍니다.</li></ul>
+<p><b>바꿔 보기</b> <code>addTen(40)</code>을 <code>addTen(70)</code>으로 바꾸면 어떤 숫자가 나올까요? 실행해서 확인하세요.</p>
+<h4>2. 메서드 호출과 map · 여러 숫자에 같은 계산 적용하기</h4>
+<p>1교시의 <code>snacks.push(&quot;사탕&quot;)</code>을 떠올려 보세요. <code>snacks</code>는 작업할 배열, <code>push</code>는 배열이 제공하는 기능, <code>(&quot;사탕&quot;)</code>은 그 기능에 넘기는 값입니다. 이렇게 배열 뒤에 점을 찍고 기능을 실행하는 것을 <b>메서드 호출</b>이라고 합니다.</p>
+<p>아래 코드를 파일 끝에 추가하세요.</p>
+<pre><code>const scores = [40, 60, 80];
+const added = scores.map(addTen);
+console.log(added);</code></pre>
+<p><code>scores.map(addTen)</code>도 같은 순서로 읽습니다. <code>scores</code> 배열에 <code>map</code>을 실행하면서 <code>addTen</code> 함수를 넘깁니다. 여기서 <code>addTen</code> 뒤에 괄호를 붙이지 않습니다. <code>map</code>이 배열에서 숫자를 하나씩 꺼내 <code>addTen(40)</code>, <code>addTen(60)</code>, <code>addTen(80)</code>을 차례로 실행하기 때문입니다.</p>
+<div class="table"><table><tr><th>들어간 값</th><th>함수가 돌려준 값</th></tr><tr><td>40</td><td>50</td></tr><tr><td>60</td><td>70</td></tr><tr><td>80</td><td>90</td></tr></table></div>
+<p>출력은 <code>[50, 70, 90]</code>입니다. <code>map</code>은 각 항목에서 나온 결과를 새 배열에 담습니다. 배열에 들어 있던 숫자 3개를 각각 계산하므로 결과도 3개입니다.</p>
+<h4>3. filter · 조건에 맞는 숫자만 남기기</h4>
+<p>아래 코드를 파일 끝에 추가하세요.</p>
+<pre><code>const isPassing = score =&gt; score &gt;= 60;
+const passed = scores.filter(isPassing);
+console.log(passed);</code></pre>
+<p><code>isPassing</code>은 숫자 하나를 받아 ‘60 이상인가?’를 확인하는 함수입니다. 예를 들어 <code>isPassing(40)</code>은 <code>false</code>, <code>isPassing(60)</code>은 <code>true</code>를 돌려줍니다. <code>filter</code>는 <code>true</code>가 나온 숫자를 원래 값 그대로 새 배열에 담습니다.</p>
+<div class="table"><table><tr><th>들어간 값</th><th>60 이상인가요?</th><th>결과</th></tr><tr><td>40</td><td><code>false</code></td><td>빠짐</td></tr><tr><td>60</td><td><code>true</code></td><td>남음</td></tr><tr><td>80</td><td><code>true</code></td><td>남음</td></tr></table></div>
+<p>마지막 출력은 <code>[60, 80]</code>입니다. 함수 안의 기준을 <code>70</code>으로 바꾸고 마지막 배열에 어떤 숫자가 남는지 확인하세요.</p>
+<p><b>여기까지 확인하기</b> <code>map</code>의 결과 <code>[50, 70, 90]</code>과 <code>filter</code>의 결과 <code>[60, 80]</code>을 터미널에서 각각 확인하세요.</p>
+<h4>같이 해 보기 · 학생 명단에서 밴드 부원 찾기</h4>
+<p>VS Code 왼쪽 <b>탐색기</b>에서 <code>day01</code> 폴더 옆의 <b>새 파일</b> 버튼을 눌러 <code>practice03.js</code>를 만드세요. 아래 코드를 넣고 저장한 다음, 터미널에서 <code>node practice03.js</code>를 실행하세요.</p>
+<pre><code>const members = [
+  { name: &quot;서진&quot;, club: &quot;보드게임&quot; },
+  { name: &quot;도윤&quot;, club: &quot;밴드&quot; },
+  { name: &quot;지우&quot;, club: &quot;보드게임&quot; }
+];
+
+const targetClub = &quot;밴드&quot;;
+const selected = members.filter(member =&gt; member.club === targetClub);
+const names = selected.map(member =&gt; member.name);
+console.log(names);</code></pre>
+<p><code>filter</code>는 동아리가 <code>targetClub</code>과 같은 학생 객체를 남깁니다. <code>map</code>은 남은 학생 객체에서 이름을 꺼냅니다. 지금은 <code>targetClub</code>이 <code>밴드</code>이므로 터미널에 <code>도윤</code>이 담긴 배열이 나옵니다.</p>
+<h3>스스로 해 보기 · 보드게임 부원 찾기</h3>
+<ol start="1"><li><code>practice03.js</code>에서 <code>targetClub</code>에 저장한 동아리 이름을 찾아 <b>보드게임</b>으로 바꾸세요.</li><li>저장한 뒤 <code>node practice03.js</code>로 다시 실행하세요.</li><li>터미널에 <code>서진</code>과 <code>지우</code>가 순서대로 담긴 배열이 나오면 성공입니다.</li></ol>
+<details><summary>풀이 확인</summary>
+<pre><code>const targetClub = &quot;보드게임&quot;;</code></pre>
+</details>
+<h3>선택 활동 · 명단에 새 학생 추가하기</h3>
+<p><code>practice03.js</code>의 마지막 줄 아래에 다음 코드를 추가하고 <code>node practice03.js</code>로 다시 실행하세요. <code>...members</code>는 기존 명단의 항목을 새 배열에 펼칩니다. <code>[first]</code>는 배열의 첫 항목을, <code>{ name }</code>은 객체의 이름을 꺼냅니다. 이렇게 필요한 값을 변수로 꺼내는 문법을 구조분해할당이라고 합니다.</p>
+<pre><code>const updated = [...members, { name: &quot;은호&quot;, club: &quot;밴드&quot; }];
+const [first] = updated;
+const { name } = first;
+console.log(name);
+console.log(members.length, updated.length);</code></pre>
+<p><b>확인</b> 첫 이름은 <code>서진</code>이고, 원래 명단과 새 명단의 인원은 각각 <code>3</code>, <code>4</code>입니다.</p></article><aside><strong>페이지 목차</strong><a href="#chapter-1-s1">오늘의 수업</a><a href="#chapter-1-s2">실습 준비 · wintercamp와 day01 폴더 만들기</a><a href="#chapter-1-s3">1교시 · 배열과 객체로 간식 목록 만들기</a><a href="#chapter-1-s4">2교시 · 메서드 호출로 목록과 글자 다루기</a><a href="#chapter-1-s5">3교시 · 조건에 맞는 학생 골라내기</a></aside></div></section>
+<section id="chapter-2" hidden><div class="layout"><article><header><small>2챕터</small><h1>React 기초와 Next.js 첫 화면</h1></header><h2 id="chapter-2-s1">오늘의 수업</h2>
+<ul><li><b>1교시 · 내 첫 React 화면</b> — JSX로 제목과 소개 문장을 표시합니다.</li><li><b>2교시 · 프로필 카드와 props</b> — 같은 카드에 이름과 동아리를 다르게 전달합니다.</li><li><b>3교시 · 카운터와 상태</b> — 버튼을 누르면 숫자가 바뀌는 화면을 만듭니다.</li><li><b>4교시 · Next.js 폴더 살펴보기</b> — <code>page.js</code>와 <code>layout.js</code>에서 각각 어떤 화면을 만드는지 확인합니다.</li><li><b>5교시 · Todo 목록</b> — <code>map()</code>으로 배열에 담긴 할 일을 화면에 표시합니다.</li><li><b>6교시 · Todo 화면 완성하기</b> — 목록을 별도 컴포넌트로 옮기고 완료 여부를 표시합니다.</li></ul>
+<h2 id="chapter-2-s2">실습 준비 · day02 폴더에 프로젝트 만들기</h2>
+<ol start="1"><li>바탕화면의 <code>wintercamp</code>를 열고 <code>day01</code>과 나란히 <code>day02</code> 폴더를 만드세요.</li><li>VS Code에서 <b>파일 → 폴더 열기</b>를 누르고 <code>바탕화면 → wintercamp → day02</code>를 선택하세요.</li><li>VS Code 위쪽의 <b>터미널 → 새 터미널</b>을 누르세요. Mac에서는 <code>⌘ + J</code>로 아래 패널을 열고 <b>터미널</b> 탭을 선택할 수도 있습니다.</li><li>화면 아래 터미널에 <code>node -v</code>를 입력하고 Enter를 누르세요. 버전이 표시되면 아래 명령을 입력하세요. 설치 확인 질문이 나오면 <code>y</code>를 입력하고 Enter를 누르세요.</li></ol>
+<pre><code>npx create-next-app@latest club-app --js --app --no-src-dir --use-npm --tailwind --eslint --no-react-compiler --disable-git --yes</code></pre>
+<ol start="5"><li>설치가 끝나고 입력 커서가 돌아오면 아래 명령을 <b>한 줄씩</b> 입력하고 각각 Enter를 누르세요.</li></ol>
+<pre><code>cd club-app
+npm run dev</code></pre>
+<ol start="6"><li>터미널에 표시된 <code>Local</code> 주소를 브라우저에서 여세요. 보통 <code>http://localhost:3000</code>입니다. 다른 포트가 표시되면 그 주소를 사용하세요.</li><li>수업 중에는 실행한 터미널을 켜 두세요. 파일을 수정하고 저장하면 브라우저에서 변경을 확인할 수 있습니다. 서버를 멈출 때는 터미널을 클릭하고 <code>Ctrl + C</code>를 누르세요.</li></ol>
+<p><b>파일 위치</b> 아래의 <code>app/page.js</code>는 모두 <code>day02 → club-app → app → page.js</code>를 뜻합니다. <code>app</code> 폴더에서 새 파일을 만들 때는 VS Code 왼쪽 탐색기에서 <b>app 폴더를 선택한 뒤 새 파일</b>을 누르세요.</p>
+<h2 id="chapter-2-s3">1교시 · JSX로 첫 화면 만들기</h2>
+<h3>같이 따라 해 보기 · 캠프 첫 화면</h3>
+<p><code>app/page.js</code>를 열고 파일 내용을 아래 코드로 바꿔 저장하세요.</p>
+<pre><code>export default function Home() {
+  const name = &quot;민지&quot;;
+  return (
+    &lt;main&gt;
+      &lt;h1&gt;겨울캠프&lt;/h1&gt;
+      &lt;p&gt;{name}님, 반갑습니다!&lt;/p&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<ul><li><code>Home</code>은 화면을 만드는 함수입니다. 이렇게 화면의 일부를 만드는 함수가 <b>컴포넌트</b>입니다.</li><li><code>return</code> 안의 태그처럼 생긴 코드를 <b>JSX</b>라고 합니다. 화면에 함께 표시할 제목과 문장을 <code>&lt;main&gt;</code>으로 묶었습니다.</li><li>JSX에서 <code>{name}</code>은 글자 <code>name</code> 대신 변수 안의 값인 <code>민지</code>를 보여 줍니다.</li></ul>
+<h3>스스로 해 보기 · 내 소개 화면</h3>
+<p><code>name</code>에 자기 이름을 넣고, <code>&lt;p&gt;</code> 아래에 <code>&lt;p&gt;오늘의 목표는 React 화면 만들기입니다.&lt;/p&gt;</code>를 추가하세요. 저장한 뒤 브라우저에 자기 이름과 목표가 보이는지 확인하세요.</p>
+<h3>한 걸음 더 · 자기소개에 동아리 넣기</h3>
+<p><code>app/page.js</code>에서 <code>const name</code> 바로 아래에 <code>const club = &quot;코딩&quot;;</code>을 추가하세요. <code>return</code> 안의 <code>&lt;main&gt;</code>에 아래 한 줄을 추가하고 저장하세요.</p>
+<pre><code>&lt;p&gt;관심 동아리 {club}&lt;/p&gt;</code></pre>
+<p><b>확인하기</b> 화면에 <code>관심 동아리 코딩</code>이 보이는지 확인하세요. <code>club</code>의 값만 바꿔 어떤 문장이 달라지는지도 살펴보세요.</p>
+<h2 id="chapter-2-s4">2교시 · props로 프로필 카드 재사용하기</h2>
+<h3>같이 따라 해 보기 · 같은 모양에 다른 내용 넣기</h3>
+<p><code>app/page.js</code> 전체를 아래 코드로 바꿉니다.</p>
+<pre><code>function ProfileCard(props) {
+  return (
+    &lt;article&gt;
+      &lt;h2&gt;{props.name}&lt;/h2&gt;
+      &lt;p&gt;{props.club}&lt;/p&gt;
+    &lt;/article&gt;
+  );
+}
+
+export default function Home() {
+  return (
+    &lt;main&gt;
+      &lt;h1&gt;동아리 소개&lt;/h1&gt;
+      &lt;ProfileCard name=&quot;민지&quot; club=&quot;수영&quot; /&gt;
+      &lt;ProfileCard name=&quot;준호&quot; club=&quot;코딩&quot; /&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<p><code>&lt;ProfileCard name=&quot;민지&quot; club=&quot;수영&quot; /&gt;</code>은 <code>ProfileCard</code>가 화면을 만들 때 사용할 두 값을 전달합니다. 이렇게 컴포넌트에 전달한 값이 <b>props</b>입니다. <code>props.name</code>을 읽는 방법은 1챕터의 <code>student.name</code>과 같습니다. 첫 카드는 <code>민지 / 수영</code>, 두 번째 카드는 <code>준호 / 코딩</code>을 표시합니다.</p>
+<h3>스스로 해 보기 · 카드 한 장 더 만들기</h3>
+<p>두 번째 <code>&lt;ProfileCard ... /&gt;</code> 줄을 복사해 바로 아래에 붙이세요. 복사한 줄의 <code>name</code>과 <code>club</code>을 바꾸고, 브라우저에 카드가 세 장 나오는지 확인하세요.</p>
+<details><summary>풀이 확인</summary>
+<pre><code>&lt;ProfileCard name=&quot;유나&quot; club=&quot;미술&quot; /&gt;</code></pre>
+</details>
+<h3>한 걸음 더 · 카드에 소개 문장 넣기</h3>
+<p><code>ProfileCard</code> 함수 안에서 <code>&lt;p&gt;{props.club}&lt;/p&gt;</code> 아래에 다음 줄을 한 번만 추가하세요.</p>
+<pre><code>&lt;p&gt;{props.name}님은 {props.club} 동아리입니다.&lt;/p&gt;</code></pre>
+<p><b>확인하기</b> 민지 카드에는 <code>민지님은 수영 동아리입니다.</code>가 보입니다. 준호 카드와 직접 추가한 카드에도 각자의 이름과 동아리가 들어갔는지 확인하세요.</p>
+<h2 id="chapter-2-s5">3교시 · 버튼으로 숫자 바꾸기</h2>
+<h3>같이 따라 해 보기 · 클릭 카운터</h3>
+<p><code>app/page.js</code> 전체를 아래 코드로 바꿉니다. 첫 줄의 <code>&quot;use client&quot;</code>도 함께 적으세요.</p>
+<pre><code>&quot;use client&quot;;
+
+import { useState } from &quot;react&quot;;
+
+export default function Home() {
+  const [count, setCount] = useState(0);
+
+  function increase() {
+    setCount(count + 1);
+  }
+
+  return (
+    &lt;main&gt;
+      &lt;h1&gt;클릭 카운터&lt;/h1&gt;
+      &lt;p&gt;누른 횟수 {count}회&lt;/p&gt;
+      &lt;button onClick={increase}&gt;한 번 추가&lt;/button&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<ol start="1"><li><code>useState(0)</code>으로 처음 화면에 보여 줄 값 <code>0</code>을 준비합니다. <code>count</code>는 현재 값이고, <code>setCount</code>는 그 값을 바꿀 때 호출하는 함수입니다.</li><li><code>onClick={increase}</code>는 버튼을 누르면 <code>increase</code>를 실행하라는 뜻입니다. 1챕터의 <code>map(addTen)</code>처럼, 나중에 실행할 함수 이름을 전달합니다.</li><li><code>setCount(count + 1)</code>이 실행되면 React가 새 숫자를 화면에 보여 줍니다. <code>&quot;use client&quot;</code>는 Next.js에서 이 파일이 버튼 클릭과 상태를 다룬다고 표시합니다.</li></ol>
+<h3>스스로 해 보기 · 한 번에 두 칸씩 올리기</h3>
+<p><code>increase</code> 함수에서 숫자 <code>1</code>을 <code>2</code>로 바꾸세요. 버튼 이름도 <code>두 번 추가</code>로 바꾸세요. 저장한 뒤 브라우저를 새로고침하고 버튼을 두 번 눌러 <code>0 → 2 → 4</code>가 되는지 확인하세요.</p>
+<h3>한 걸음 더 · 처음으로 버튼 만들기</h3>
+<p><code>app/page.js</code>의 <code>increase</code> 함수 아래에 다음 함수를 추가하세요.</p>
+<pre><code>function reset() {
+  setCount(0);
+}</code></pre>
+<p>기존 버튼 바로 아래에 새 버튼을 하나 추가하세요.</p>
+<pre><code>&lt;button onClick={reset}&gt;처음으로&lt;/button&gt;</code></pre>
+<p><b>확인하기</b> 숫자를 <code>4</code>까지 올린 뒤 <b>처음으로</b>를 누르면 <code>0</code>이 나옵니다. 다시 올리는 버튼을 누르면 숫자가 <code>2</code>가 되는지 확인하세요.</p>
+<h2 id="chapter-2-s6">4교시 · page.js와 layout.js 읽기</h2>
+<h3>같이 따라 해 보기 · 페이지 내용과 공통 화면 찾기</h3>
+<ul><li><code>app/page.js</code>는 브라우저의 첫 주소 <code>/</code>에 들어갈 내용을 만듭니다. 1~3교시에서 바꾼 파일입니다.</li><li><code>app/layout.js</code>는 페이지를 감싸는 틀입니다. 파일 안의 <code>{children}</code> 위치에 현재 페이지가 들어갑니다.</li></ul>
+<p><code>app/layout.js</code>에서 <code>{children}</code>을 찾으세요. 그 바로 위에 아래 한 줄을 넣고 저장하세요. 기존 <code>&lt;html&gt;</code>, <code>&lt;body&gt;</code>, <code>{children}</code>은 자리에 둡니다.</p>
+<pre><code>&lt;header&gt;겨울캠프 웹 실습&lt;/header&gt;</code></pre>
+<p>브라우저에서 공통 제목 아래에 3교시 카운터가 보이는지 확인하세요. <code>app/page.js</code>의 제목을 바꿔 보면 페이지 제목과 공통 제목이 서로 다른 파일에서 나온다는 것을 확인할 수 있습니다.</p>
+<h3>스스로 해 보기 · 공통 제목 바꾸기</h3>
+<p><code>app/layout.js</code>에 추가한 <code>겨울캠프 웹 실습</code>을 <code>우리 반 실습실</code>로 바꾸세요. 브라우저에 새 공통 제목과 카운터가 함께 보이면 성공입니다.</p>
+<h3>한 걸음 더 · 공통 안내를 화면 아래에 넣기</h3>
+<p><code>app/layout.js</code>에서 <code>{children}</code> 바로 아래에 다음 줄을 추가하세요. <code>&lt;footer&gt;</code>도 <code>&lt;body&gt;</code> 안에 둡니다.</p>
+<pre><code>&lt;footer&gt;겨울캠프 2챕터&lt;/footer&gt;</code></pre>
+<p><b>확인하기</b> 브라우저 화면에서 <b>공통 제목 → 카운터 → 겨울캠프 2챕터</b> 순서로 보이는지 확인하세요. 가운데 카운터가 들어가는 위치는 <code>{children}</code>입니다.</p>
+<h2 id="chapter-2-s7">5교시 · map으로 Todo 목록 표시하기</h2>
+<h3>같이 따라 해 보기 · 할 일 배열을 화면에 올리기</h3>
+<p><code>app/page.js</code> 전체를 아래 코드로 바꿉니다.</p>
+<pre><code>const todos = [
+  { id: 1, title: &quot;교재 읽기&quot;, done: true },
+  { id: 2, title: &quot;예제 실행하기&quot;, done: false },
+];
+
+export default function Home() {
+  return (
+    &lt;main&gt;
+      &lt;h1&gt;오늘 할 일&lt;/h1&gt;
+      &lt;ul&gt;
+        {todos.map(todo =&gt; &lt;li key={todo.id}&gt;{todo.title}&lt;/li&gt;)}
+      &lt;/ul&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<p>1챕터에는 <code>map()</code>으로 학생 객체마다 이름을 하나씩 꺼냈습니다. 이번에는 할 일 객체 하나마다 <code>&lt;li&gt;</code>를 하나씩 만듭니다. <code>key</code>에는 React가 목록 항목을 구분할 수 있도록 서로 다른 <code>id</code>를 넣습니다.</p>
+<h3>스스로 해 보기 · 할 일 한 줄 추가하기</h3>
+<p><code>todos</code> 배열의 마지막에 아래 객체를 추가하세요. 저장한 뒤 브라우저에 <code>실습 코드 저장하기</code>가 세 번째로 보이는지 확인하세요.</p>
+<pre><code>{ id: 3, title: &quot;실습 코드 저장하기&quot;, done: false },</code></pre>
+<h3>한 걸음 더 · 할 일 개수 보여 주기</h3>
+<p><code>app/page.js</code>에서 <code>&lt;h1&gt;오늘 할 일&lt;/h1&gt;</code> 바로 아래에 다음 줄을 추가하세요. 1챕터의 <code>.length</code>로 배열에 담긴 항목 수를 확인할 수 있습니다.</p>
+<pre><code>&lt;p&gt;총 {todos.length}개&lt;/p&gt;</code></pre>
+<p><b>확인하기</b> 앞의 실습에서 할 일을 한 개 추가했다면 <code>총 3개</code>가 보입니다. <code>todos</code> 배열 끝에 <code>id</code>가 <code>4</code>인 할 일을 하나 추가하면 새 항목이 보이고 개수도 <code>총 4개</code>로 바뀝니다.</p>
+<h2 id="chapter-2-s8">6교시 · Todo 목록을 컴포넌트로 분리하기</h2>
+<h3>같이 따라 해 보기 · 완료 표시 넣기</h3>
+<ol start="1"><li>왼쪽 탐색기에서 <b>app 폴더 → 새 파일</b>을 눌러 <code>TodoList.js</code>를 만드세요.</li><li>새 파일에 아래 코드를 넣고 저장하세요.</li></ol>
+<pre><code>export default function TodoList(props) {
+  return (
+    &lt;ul&gt;
+      {props.todos.map(todo =&gt; (
+        &lt;li key={todo.id}&gt;
+          {todo.title} {todo.done ? &quot;(완료)&quot; : &quot;(진행 중)&quot;}
+        &lt;/li&gt;
+      ))}
+    &lt;/ul&gt;
+  );
+}</code></pre>
+<ol start="3"><li><code>app/page.js</code> 맨 위에 <code>import TodoList from &quot;./TodoList&quot;;</code>를 추가하세요.</li><li><code>app/page.js</code>에 있는 <code>&lt;ul&gt;</code>부터 <code>&lt;/ul&gt;</code>까지를 아래 한 줄로 바꾸세요. <code>todos</code> 배열은 <code>page.js</code>에 둡니다.</li></ol>
+<pre><code>&lt;TodoList todos={todos} /&gt;</code></pre>
+<p><code>page.js</code>가 <code>todos</code> 배열을 props로 전달하고, <code>TodoList.js</code>가 그 배열을 화면에 표시합니다. <code>todo.done ? &quot;(완료)&quot; : &quot;(진행 중)&quot;</code>은 <code>done</code>이 <code>true</code>이면 앞 글자를, <code>false</code>이면 뒤 글자를 고릅니다.</p>
+<h3>스스로 해 보기 · 할 일 하나 완료 처리하기</h3>
+<p><code>app/page.js</code>에서 두 번째 할 일의 <code>done: false</code>를 <code>done: true</code>로 바꾸세요. 저장한 뒤 <code>예제 실행하기 (완료)</code>가 표시되는지 확인하세요.</p>
+<h3>한 걸음 더 · 완료 상태 표시를 바꿔 보기</h3>
+<p><code>app/TodoList.js</code>에서 <code>&quot;(완료)&quot;</code>와 <code>&quot;(진행 중)&quot;</code>을 각각 <code>&quot;✅ 완료&quot;</code>와 <code>&quot;⬜ 진행 중&quot;</code>으로 바꾸세요. <code>app/page.js</code>에서 <code>done</code>이 <code>false</code>인 항목을 하나 골라 <code>true</code>로 바꾸세요.</p>
+<p><b>확인하기</b> 저장하고 브라우저를 확인하세요. 맨 처음에는 <code>⬜ 진행 중</code>이던 항목이 <code>✅ 완료</code>로 바뀝니다. 표시 문구를 작성한 파일과 <code>done</code> 값을 바꾼 파일이 각각 어디인지 찾아보세요.</p>
+<h2 id="chapter-2-s9">마무리 확인</h2>
+<ul><li>첫 화면의 제목을 바꾸려면 어느 파일을 열어야 하나요?</li><li><code>TodoList</code>가 목록을 화면에 표시할 수 있도록 어떤 값을 props로 전달했나요?</li></ul>
+<h2 id="chapter-2-s10">참고 자료</h2>
+<ul><li><a href="https://react.dev/learn">React 첫걸음</a></li><li><a href="https://nextjs.org/docs/app/api-reference/cli/create-next-app">Next.js 프로젝트 생성 명령</a></li></ul></article><aside><strong>페이지 목차</strong><a href="#chapter-2-s1">오늘의 수업</a><a href="#chapter-2-s2">실습 준비 · day02 폴더에 프로젝트 만들기</a><a href="#chapter-2-s3">1교시 · JSX로 첫 화면 만들기</a><a href="#chapter-2-s4">2교시 · props로 프로필 카드 재사용하기</a><a href="#chapter-2-s5">3교시 · 버튼으로 숫자 바꾸기</a><a href="#chapter-2-s6">4교시 · page.js와 layout.js 읽기</a><a href="#chapter-2-s7">5교시 · map으로 Todo 목록 표시하기</a><a href="#chapter-2-s8">6교시 · Todo 목록을 컴포넌트로 분리하기</a><a href="#chapter-2-s9">마무리 확인</a><a href="#chapter-2-s10">참고 자료</a></aside></div></section>
+<section id="chapter-3" hidden><div class="layout"><article><header><small>3챕터</small><h1>Next.js 라우팅과 사용자 이벤트 처리</h1></header><h2 id="chapter-3-s1">오늘의 수업</h2>
+<ul><li><b>1교시 · 주소와 페이지 만들기</b> — 폴더 이름에 따라 웹 주소가 달라지는 것을 확인합니다.</li><li><b>2교시 · 목록과 상세 페이지 연결하기</b> — <code>Link</code>와 동적 라우팅으로 메모마다 상세 화면을 만듭니다.</li><li><b>3교시 · 공통 메뉴와 버튼으로 이동하기</b> — <code>layout.js</code>와 <code>useRouter()</code>로 여러 화면을 연결합니다.</li><li><b>4교시 · 입력한 글자 보여 주기</b> — <code>onChange</code>와 <code>useState</code>로 입력값을 화면에 표시합니다.</li><li><b>5교시 · 메모 등록과 삭제하기</b> — <code>onSubmit</code>과 <code>onClick</code>으로 목록을 바꿉니다.</li><li><b>6교시 · 메모 검색하기</b> — <code>filter()</code>와 <code>includes()</code>를 이용해 검색 결과를 표시합니다.</li></ul>
+<h2 id="chapter-3-s2">실습 준비 · day03 폴더에 프로젝트 만들기</h2>
+<ol start="1"><li>바탕화면의 <code>wintercamp</code>를 열고 <code>day01</code>, <code>day02</code> 옆에 <code>day03</code> 폴더를 만드세요.</li><li>VS Code에서 <b>파일 → 폴더 열기</b>를 누르고 <code>바탕화면 → wintercamp → day03</code>을 선택하세요.</li><li>상단 메뉴에서 <b>터미널 → 새 터미널</b>을 클릭하세요. Mac에서는 <code>⌘ + J</code>로 아래쪽 패널을 열고 <b>터미널</b> 탭을 선택할 수도 있습니다.</li><li>화면 아래 터미널에 다음 명령을 입력하고 Enter를 누르세요. 설치 여부를 묻는다면 <code>y</code>를 입력하고 Enter를 누르세요.</li></ol>
+<pre><code>npx create-next-app@latest memo-app --js --app --no-src-dir --use-npm --tailwind --eslint --no-react-compiler --disable-git --yes</code></pre>
+<ol start="5"><li>설치가 끝나면 다음 명령을 한 줄씩 입력하고 각각 Enter를 누르세요.</li></ol>
+<pre><code>cd memo-app
+npm run dev</code></pre>
+<ol start="6"><li>터미널에 나온 <code>Local</code> 주소를 브라우저에서 엽니다. 보통 <code>http://localhost:3000</code>입니다. 이미 다른 서버가 실행 중이라면 터미널에 표시된 주소를 사용하세요.</li><li>코드를 바꿀 때마다 저장하고 (<code>⌘ + S</code> 또는 <code>Ctrl + S</code>) 브라우저에서 결과를 확인하세요. 개발 서버는 수업 중 켜 두고, 종료할 때는 터미널에서 <code>Ctrl + C</code>를 누릅니다.</li></ol>
+<p><b>파일 위치</b> 오늘의 <code>app</code> 폴더는 모두 <code>wintercamp → day03 → memo-app → app</code>을 뜻합니다. 새 폴더와 파일은 VS Code 왼쪽 탐색기에서 원하는 상위 폴더를 선택한 뒤 <b>새 폴더</b> 또는 <b>새 파일</b> 버튼을 누르면 만들 수 있습니다.</p>
+<h2 id="chapter-3-s3">1교시 · 파일 기반 라우팅</h2>
+<h3>같이 따라 해 보기 · 메인 페이지와 소개 페이지</h3>
+<p><code>app/page.js</code>를 열어 전체 코드를 아래와 같이 바꾸세요.</p>
+<pre><code>export default function Home() {
+  return (
+    &lt;main&gt;
+      &lt;h1&gt;나의 메모장&lt;/h1&gt;
+      &lt;p&gt;오늘의 할 일을 기록해 보세요.&lt;/p&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<p>저장하고 브라우저에서 첫 화면 <code>/</code>을 확인합니다. 이제 별도 소개 페이지를 만들어 봅시다.</p>
+<ol start="1"><li>왼쪽 탐색기에서 <code>app</code> 폴더를 선택하고 <b>새 폴더</b>를 눌러 <code>about</code> 폴더를 만드세요.</li><li><code>about</code> 폴더를 선택하고 <b>새 파일</b>을 눌러 <code>page.js</code>를 만드세요.</li><li><code>app/about/page.js</code>에 아래 코드를 입력하고 저장하세요.</li></ol>
+<pre><code>export default function About() {
+  return (
+    &lt;main&gt;
+      &lt;h1&gt;메모장 소개&lt;/h1&gt;
+      &lt;p&gt;메모를 등록하고 검색할 수 있습니다.&lt;/p&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<p>브라우저 주소 뒤에 <code>/about</code>을 입력해 Enter를 누르면 소개 화면이 나옵니다. Next.js에서 주소에 따라 화면을 연결하는 기능을 <b>라우팅</b>이라고 합니다.</p>
+<div class="table"><table><tr><th>파일 위치</th><th>브라우저 주소</th></tr><tr><td><code>app/page.js</code></td><td><code>/</code></td></tr><tr><td><code>app/about/page.js</code></td><td><code>/about</code></td></tr></table></div>
+<h3>스스로 해 보기 · 도움말 페이지</h3>
+<p><code>app</code> 안에 <code>help</code> 폴더를 만들고 그 안에 <code>page.js</code>를 만드세요. 소개 페이지의 코드를 참고해서 화면 제목을 <code>사용 방법</code>으로, 설명을 <code>메모를 작성해 보세요.</code>로 바꾸세요. <code>/help</code>로 접속하여 두 문장이 보이는지 확인하세요.</p>
+<details><summary>풀이 확인</summary>
+<pre><code>export default function Help() {
+  return (
+    &lt;main&gt;
+      &lt;h1&gt;사용 방법&lt;/h1&gt;
+      &lt;p&gt;메모를 작성해 보세요.&lt;/p&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+</details>
+<h3>한 걸음 더 · 중첩된 주소 만들기</h3>
+<p><code>app/help</code> 안에 <code>faq</code> 폴더를 만들고, 그 안에 <code>page.js</code>를 새로 만든 뒤 아래 코드를 작성하세요.</p>
+<pre><code>export default function Faq() {
+  return &lt;h1&gt;자주 묻는 질문&lt;/h1&gt;;
+}</code></pre>
+<p><code>/help/faq</code>로 접속하세요. <code>help</code> 아래에 <code>faq</code> 폴더를 만들었으므로 주소도 두 단계로 연결됩니다.</p>
+<h2 id="chapter-3-s4">2교시 · Link와 동적 라우팅</h2>
+<h3>같이 따라 해 보기 · 메모 목록에서 상세 화면으로</h3>
+<p><code>app</code> 안에 <code>memos</code> 폴더를 만든 뒤 <code>app/memos/page.js</code>를 만들고 아래 코드를 넣으세요.</p>
+<pre><code>import Link from &quot;next/link&quot;;
+
+export default function MemoPage() {
+  return (
+    &lt;main&gt;
+      &lt;h1&gt;메모 목록&lt;/h1&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;Link href=&quot;/memos/1&quot;&gt;JavaScript 복습&lt;/Link&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;Link href=&quot;/memos/2&quot;&gt;React 연습&lt;/Link&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<p><code>Link</code>는 다른 페이지로 이동할 수 있게 해 주는 컴포넌트입니다. <code>href</code>에 이동할 주소를 적습니다. 이제 링크를 눌렀을 때 표시할 화면을 준비합니다.</p>
+<ol start="1"><li><code>app/memos</code> 폴더 안에 이름이 정확히 <code>[id]</code>인 폴더를 만드세요. 대괄호도 포함해야 합니다.</li><li>그 안에 <code>page.js</code>를 만들고 아래 코드를 작성하세요.</li></ol>
+<pre><code>import Link from &quot;next/link&quot;;
+
+export default async function MemoDetail({ params }) {
+  const { id } = await params;
+
+  return (
+    &lt;main&gt;
+      &lt;h1&gt;메모 상세&lt;/h1&gt;
+      &lt;p&gt;선택한 메모 번호 {id}&lt;/p&gt;
+      &lt;Link href=&quot;/memos&quot;&gt;목록으로 돌아가기&lt;/Link&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<p><code>[id]</code>는 주소에서 바뀔 수 있는 부분입니다. <code>await params</code>는 Next.js가 전달하는 주소 정보를 가져옵니다. 그중 <code>id</code>를 꺼내 화면에 표시합니다. <code>async</code>와 <code>await</code>의 자세한 의미는 4챕터에 배웁니다.</p>
+<div class="table"><table><tr><th>클릭한 링크</th><th><code>id</code>의 값</th><th>화면에 보이는 글자</th></tr><tr><td><code>/memos/1</code></td><td><code>&quot;1&quot;</code></td><td>선택한 메모 번호 1</td></tr><tr><td><code>/memos/2</code></td><td><code>&quot;2&quot;</code></td><td>선택한 메모 번호 2</td></tr></table></div>
+<p><code>/memos</code>에 접속해서 두 링크를 각각 클릭하고, 상세 페이지에서 <b>목록으로 돌아가기</b>를 눌러 보세요.</p>
+<h3>스스로 해 보기 · 세 번째 메모 연결하기</h3>
+<p><code>app/memos/page.js</code>의 두 번째 <code>&lt;li&gt;</code>를 복사해서 바로 아래에 붙이세요. 링크 주소의 번호를 <code>3</code>으로, 글자를 <code>Next.js 연습</code>으로 바꾸세요. 세 번째 링크를 눌렀을 때 <code>선택한 메모 번호 3</code>이 보이면 성공입니다.</p>
+<details><summary>풀이 확인</summary>
+<pre><code>&lt;li&gt;&lt;Link href=&quot;/memos/3&quot;&gt;Next.js 연습&lt;/Link&gt;&lt;/li&gt;</code></pre>
+</details>
+<h3>한 걸음 더 · 상세 화면 문장 추가</h3>
+<p><code>app/memos/[id]/page.js</code>에서 기존 <code>&lt;p&gt;</code> 아래에 <code>&lt;p&gt;메모 번호 {id}번을 보고 있습니다.&lt;/p&gt;</code>를 추가하세요. <code>/memos/2</code>와 <code>/memos/3</code>에서 번호가 각각 달라지는지 확인하세요.</p>
+<h2 id="chapter-3-s5">3교시 · 공통 메뉴와 useRouter</h2>
+<h3>같이 따라 해 보기 · 모든 페이지에 메뉴 달기</h3>
+<p><code>app/layout.js</code>를 열고 맨 위에 다음 줄을 추가하세요.</p>
+<pre><code>import Link from &quot;next/link&quot;;</code></pre>
+<p>파일에서 <code>{children}</code>을 찾아 그 바로 위에 아래 메뉴를 추가하세요. <code>&lt;body&gt;</code> 안에 메뉴와 <code>{children}</code>을 함께 둡니다.</p>
+<pre><code>&lt;nav className=&quot;flex gap-4 p-4 border-b&quot;&gt;
+  &lt;Link href=&quot;/&quot;&gt;메인&lt;/Link&gt;
+  &lt;Link href=&quot;/about&quot;&gt;소개&lt;/Link&gt;
+  &lt;Link href=&quot;/memos&quot;&gt;메모 목록&lt;/Link&gt;
+&lt;/nav&gt;</code></pre>
+<p><code>className</code>은 간단한 간격과 테두리를 지정합니다. 자세한 스타일링은 4챕터에 배웁니다.<br />브라우저에서 메뉴를 번갈아 클릭하세요. 각 페이지의 내용은 바뀌고 공통 메뉴는 계속 표시됩니다.</p>
+<h3>같이 따라 해 보기 · 버튼을 눌러 이동하기</h3>
+<p><code>app/page.js</code>를 아래 코드 전체로 바꾸세요.</p>
+<pre><code>&quot;use client&quot;;
+
+import { useRouter } from &quot;next/navigation&quot;;
+
+export default function Home() {
+  const router = useRouter();
+
+  function goToMemos() {
+    router.push(&quot;/memos&quot;);
+  }
+
+  return (
+    &lt;main&gt;
+      &lt;h1&gt;나의 메모장&lt;/h1&gt;
+      &lt;button className=&quot;border p-2&quot; onClick={goToMemos}&gt;
+        메모 목록 열기
+      &lt;/button&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<ul><li><code>useRouter()</code>는 코드에서 페이지를 이동할 수 있는 기능을 제공합니다.</li><li><code>router.push(&quot;/memos&quot;)</code>는 브라우저를 메모 목록 주소로 이동시킵니다.</li><li><code>onClick={goToMemos}</code>는 버튼을 누를 때 함수를 실행합니다. 클릭을 다루는 페이지이므로 파일 맨 위에 <code>&quot;use client&quot;</code>를 적었습니다.</li></ul>
+<h3>스스로 해 보기 · 공통 메뉴에 도움말 추가</h3>
+<p><code>app/layout.js</code>에서 기존 메뉴 링크를 한 줄 복사해 <code>/help</code>로 이동하는 <code>도움말</code> 링크를 추가하세요. 어느 페이지에서든 도움말 화면으로 이동할 수 있는지 확인하세요.</p>
+<details><summary>풀이 확인</summary>
+<pre><code>&lt;Link href=&quot;/help&quot;&gt;도움말&lt;/Link&gt;</code></pre>
+</details>
+<h3>한 걸음 더 · 소개 버튼 추가</h3>
+<p><code>app/page.js</code>의 <code>goToMemos</code> 함수 바로 아래에 다음 함수를 추가하세요.</p>
+<pre><code>function goToAbout() {
+  router.push(&quot;/about&quot;);
+}</code></pre>
+<p>기존 버튼 바로 아래에 다음 버튼을 추가하세요.</p>
+<pre><code>&lt;button className=&quot;border p-2&quot; onClick={goToAbout}&gt;소개 보기&lt;/button&gt;</code></pre>
+<p>메인 페이지에서 두 버튼을 번갈아 눌러 각각 목록과 소개 화면으로 이동하는지 확인하세요.</p>
+<h2 id="chapter-3-s6">4교시 · onChange와 입력값 관리</h2>
+<h3>같이 따라 해 보기 · 입력하는 글자를 바로 보여 주기</h3>
+<p><code>app</code> 안에 <code>write</code> 폴더를 만들고 <code>app/write/page.js</code>를 만든 뒤 아래 코드를 넣으세요.</p>
+<pre><code>&quot;use client&quot;;
+
+import { useState } from &quot;react&quot;;
+
+export default function WritePage() {
+  const [text, setText] = useState(&quot;&quot;);
+
+  function handleChange(event) {
+    setText(event.target.value);
+  }
+
+  return (
+    &lt;main&gt;
+      &lt;h1&gt;메모 작성&lt;/h1&gt;
+      &lt;input
+        className=&quot;border p-2&quot;
+        value={text}
+        onChange={handleChange}
+        placeholder=&quot;메모를 입력하세요&quot;
+      /&gt;
+      &lt;p&gt;입력한 내용 {text}&lt;/p&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<p><code>/write</code>로 접속하고 입력창에 <code>안녕하세요</code>를 타이핑하세요. 글자를 입력하는 순서에 맞춰 아래 문장도 달라집니다.</p>
+<div class="table"><table><tr><th>코드</th><th>하는 일</th></tr><tr><td><code>useState(&quot;&quot;)</code></td><td>처음에 빈 글자를 준비합니다.</td></tr><tr><td><code>onChange={handleChange}</code></td><td>입력값이 바뀔 때 함수를 실행합니다.</td></tr><tr><td><code>event.target.value</code></td><td>현재 입력창에 들어 있는 글자를 가져옵니다.</td></tr><tr><td><code>setText(...)</code></td><td>React에 새 입력값을 저장합니다.</td></tr><tr><td><code>value={text}</code></td><td>입력창에 현재 상태를 보여 줍니다.</td></tr></table></div>
+<h3>스스로 해 보기 · 입력한 글자 수 표시</h3>
+<p><code>app/write/page.js</code>에서 <code>&lt;p&gt;입력한 내용 {text}&lt;/p&gt;</code> 바로 아래에 아래 줄을 추가하고 저장하세요.</p>
+<pre><code>&lt;p&gt;글자 수 {text.length}자&lt;/p&gt;</code></pre>
+<p><code>사과</code>를 입력하면 <code>글자 수 2자</code>, <code>바나나</code>를 입력하면 <code>글자 수 3자</code>가 표시되는지 확인하세요.</p>
+<h3>한 걸음 더 · 입력 내용 지우기</h3>
+<p><code>handleChange</code> 함수 아래에 다음 함수를 추가하세요.</p>
+<pre><code>function clearText() {
+  setText(&quot;&quot;);
+}</code></pre>
+<p><code>return</code> 안의 기존 입력창 아래에 다음 버튼을 추가합니다.</p>
+<pre><code>&lt;button className=&quot;border p-2&quot; onClick={clearText}&gt;지우기&lt;/button&gt;</code></pre>
+<p>글자를 입력하고 지우기 버튼을 누르세요. 입력창과 미리보기가 함께 비워지고 글자 수가 0이 되는지 확인하세요.</p>
+<h2 id="chapter-3-s7">5교시 · onSubmit으로 메모 등록하고 삭제하기</h2>
+<h3>같이 따라 해 보기 · 입력 내용을 목록에 담기</h3>
+<p>4교시에서 만든 <code>app/write/page.js</code> 전체를 아래 코드로 바꿉니다.</p>
+<pre><code>&quot;use client&quot;;
+
+import { useState } from &quot;react&quot;;
+
+export default function WritePage() {
+  const [text, setText] = useState(&quot;&quot;);
+  const [memos, setMemos] = useState([&quot;JavaScript 복습&quot;]);
+
+  function handleSubmit(event) {
+    event.preventDefault();
+
+    if (text.trim() === &quot;&quot;) {
+      return;
+    }
+
+    setMemos([...memos, text]);
+    setText(&quot;&quot;);
+  }
+
+  return (
+    &lt;main&gt;
+      &lt;h1&gt;메모 관리&lt;/h1&gt;
+      &lt;form onSubmit={handleSubmit}&gt;
+        &lt;input
+          className=&quot;border p-2&quot;
+          value={text}
+          onChange={event =&gt; setText(event.target.value)}
+          placeholder=&quot;메모를 입력하세요&quot;
+        /&gt;
+        &lt;button className=&quot;border p-2&quot; type=&quot;submit&quot;&gt;등록&lt;/button&gt;
+      &lt;/form&gt;
+      &lt;ul&gt;
+        {memos.map((memo, index) =&gt; (
+          &lt;li key={index}&gt;{memo}&lt;/li&gt;
+        ))}
+      &lt;/ul&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<ul><li><code>onSubmit</code>은 등록 버튼을 누르거나 입력창에서 Enter를 누를 때 실행됩니다.</li><li><code>event.preventDefault()</code>는 폼을 제출할 때 브라우저가 새로고침되는 기본 동작을 막습니다.</li><li><code>text.trim()</code>은 앞뒤 공백을 제거합니다. 빈 글자라면 <code>return</code>으로 등록을 멈춥니다.</li><li><code>...memos</code>는 기존 메모를 새 배열에 펼칩니다. 뒤에 <code>text</code>를 넣고 <code>setMemos()</code>를 호출하면 새 목록이 화면에 표시됩니다.</li><li><code>setText(&quot;&quot;)</code>는 등록이 끝난 뒤 입력창을 비웁니다.</li></ul>
+<p><b>확인하기</b> <code>/write</code>에서 <code>React 연습</code>을 등록해 보세요. 기존 메모 아래에 새 메모가 추가되고 입력창이 비워집니다. 아무것도 입력하지 않고 등록하면 목록이 늘어나지 않습니다. 이 실습에서는 브라우저를 새로고침하면 처음 목록으로 돌아갑니다.</p>
+<h3>스스로 해 보기 · 메모 등록 연습</h3>
+<p>입력창의 안내 문구 <code>메모를 입력하세요</code>를 <code>오늘 할 일을 입력하세요</code>로 바꾸세요. 브라우저에서 <code>영어 단어 외우기</code>와 <code>책 읽기</code>를 각각 등록하고 두 항목이 목록에 보이는지 확인하세요.</p>
+<h3>한 걸음 더 · 메모 삭제하기</h3>
+<p><code>handleSubmit</code> 함수 바로 아래에 다음 함수를 추가하세요.</p>
+<pre><code>function removeMemo(targetIndex) {
+  setMemos(memos.filter((memo, index) =&gt; index !== targetIndex));
+}</code></pre>
+<p><code>filter()</code>가 삭제할 위치를 제외한 메모들을 새 배열에 담습니다. <code>!==</code>는 두 값이 서로 다른지 확인합니다.</p>
+<p><code>return</code> 안에 있는 기존 <code>&lt;li key={index}&gt;{memo}&lt;/li&gt;</code> 한 줄을 다음 코드로 바꾸세요.</p>
+<pre><code>&lt;li key={index}&gt;
+  {memo}
+  &lt;button
+    className=&quot;border px-2 ml-2&quot;
+    onClick={() =&gt; removeMemo(index)}
+  &gt;
+    삭제
+  &lt;/button&gt;
+&lt;/li&gt;</code></pre>
+<p>각 메모 옆에 삭제 버튼이 나타납니다. 메모를 두 개 이상 등록하고 가운데 항목의 삭제 버튼을 눌러 해당 항목만 사라지는지 확인하세요. 이 목록에는 버튼을 가진 단순한 문자열을 사용하므로 학습용으로 배열의 인덱스를 <code>key</code>로 사용합니다.</p>
+<h2 id="chapter-3-s8">6교시 · filter로 메모 검색하기</h2>
+<h3>같이 따라 해 보기 · 검색어에 맞는 메모만 표시하기</h3>
+<p>이번에는 검색 전용 화면을 만듭니다. <code>app</code> 폴더 아래에 <code>search</code> 폴더를 만들고 그 안에 <code>page.js</code>를 생성하세요.</p>
+<pre><code>&quot;use client&quot;;
+
+import { useState } from &quot;react&quot;;
+
+const memos = [
+  { id: 1, title: &quot;JavaScript 복습&quot; },
+  { id: 2, title: &quot;React 연습&quot; },
+  { id: 3, title: &quot;Next.js 연습&quot; },
+];
+
+export default function SearchPage() {
+  const [keyword, setKeyword] = useState(&quot;&quot;);
+
+  const results = memos.filter(memo =&gt;
+    memo.title.includes(keyword)
+  );
+
+  return (
+    &lt;main&gt;
+      &lt;h1&gt;메모 검색&lt;/h1&gt;
+      &lt;input
+        className=&quot;border p-2&quot;
+        value={keyword}
+        onChange={event =&gt; setKeyword(event.target.value)}
+        placeholder=&quot;검색어를 입력하세요&quot;
+      /&gt;
+      &lt;p&gt;검색 결과 {results.length}개&lt;/p&gt;
+      &lt;ul&gt;
+        {results.map(memo =&gt; (
+          &lt;li key={memo.id}&gt;{memo.title}&lt;/li&gt;
+        ))}
+      &lt;/ul&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<p>1챕터에서 배운 <code>includes()</code>, <code>filter()</code>, <code>map()</code>을 이어서 사용합니다. <code>includes()</code>는 제목에 검색어가 들어 있는지 확인하고, <code>filter()</code>는 조건에 맞는 메모 객체만 남기며, <code>map()</code>은 남은 객체를 화면의 목록으로 바꿉니다.</p>
+<div class="table"><table><tr><th>입력한 검색어</th><th>화면에 보이는 메모</th></tr><tr><td>빈 문자열</td><td>세 개 모두</td></tr><tr><td><code>연습</code></td><td>React 연습, Next.js 연습</td></tr><tr><td><code>React</code></td><td>React 연습</td></tr><tr><td><code>수영</code></td><td>없음</td></tr></table></div>
+<h3>스스로 해 보기 · 검색할 메모 추가하기</h3>
+<p><code>app/search/page.js</code>의 <code>memos</code> 배열 끝에 <code>{ id: 4, title: &quot;React 복습&quot; },</code>을 추가하세요. 저장하고 <code>/search</code>에서 <code>복습</code>을 입력했을 때 <code>JavaScript 복습</code>, <code>React 복습</code> 두 개가 보이는지 확인하세요.</p>
+<h3>한 걸음 더 · 검색 결과가 없을 때 안내하기</h3>
+<p><code>&lt;p&gt;검색 결과 {results.length}개&lt;/p&gt;</code> 바로 아래에 다음 줄을 추가하세요.</p>
+<pre><code>{results.length === 0 &amp;&amp; &lt;p&gt;검색 결과가 없습니다.&lt;/p&gt;}</code></pre>
+<p><code>&amp;&amp;</code> 왼쪽 조건이 참이면 오른쪽 문장이 표시됩니다. 존재하지 않는 검색어를 입력해 안내 문구가 보이는지 확인하세요. 검색어를 지우면 안내 문구가 사라지고 네 개의 목록이 나옵니다.</p>
+<p><b>공통 메뉴에서 이동하기</b> <code>app/layout.js</code>의 메뉴에 <code>&lt;Link href=&quot;/write&quot;&gt;메모 작성&lt;/Link&gt;</code>와 <code>&lt;Link href=&quot;/search&quot;&gt;메모 검색&lt;/Link&gt;</code>를 추가하고 두 화면을 번갈아 열어 보세요.</p>
+<h2 id="chapter-3-s9">마무리 확인</h2>
+<ul><li><input type="checkbox" aria-label="학습 완료"> 폴더와 <code>page.js</code>를 만들어 주소에 맞는 페이지를 열 수 있습니다.</li><li><input type="checkbox" aria-label="학습 완료"> <code>Link</code>와 <code>router.push()</code>로 페이지를 이동할 수 있습니다.</li><li><input type="checkbox" aria-label="학습 완료"> 입력창의 글자를 <code>useState</code>로 관리할 수 있습니다.</li><li><input type="checkbox" aria-label="학습 완료"> 메모 등록과 삭제를 확인할 수 있습니다.</li><li><input type="checkbox" aria-label="학습 완료"> 검색어에 맞는 항목만 화면에 표시할 수 있습니다.</li></ul>
+<h2 id="chapter-3-s10">참고 자료</h2>
+<ul><li><a href="https://nextjs.org/docs/app/getting-started/layouts-and-pages">Next.js 라우팅과 페이지 이동</a></li><li><a href="https://nextjs.org/docs/app/api-reference/file-conventions/dynamic-routes">동적 라우팅</a></li><li><a href="https://nextjs.org/docs/app/api-reference/functions/use-router">useRouter</a></li><li><a href="https://react.dev/learn/adding-interactivity">React 상태 관리</a></li></ul></article><aside><strong>페이지 목차</strong><a href="#chapter-3-s1">오늘의 수업</a><a href="#chapter-3-s2">실습 준비 · day03 폴더에 프로젝트 만들기</a><a href="#chapter-3-s3">1교시 · 파일 기반 라우팅</a><a href="#chapter-3-s4">2교시 · Link와 동적 라우팅</a><a href="#chapter-3-s5">3교시 · 공통 메뉴와 useRouter</a><a href="#chapter-3-s6">4교시 · onChange와 입력값 관리</a><a href="#chapter-3-s7">5교시 · onSubmit으로 메모 등록하고 삭제하기</a><a href="#chapter-3-s8">6교시 · filter로 메모 검색하기</a><a href="#chapter-3-s9">마무리 확인</a><a href="#chapter-3-s10">참고 자료</a></aside></div></section>
+<section id="chapter-4" hidden><div class="layout"><article><header><small>4챕터</small><h1>API 데이터 가져오기와 스타일링</h1></header><h2 id="chapter-4-s1">오늘의 수업</h2>
+<ul><li><b>1교시 · 비동기 처리와 async/await</b> — 시간이 걸리는 작업의 실행 순서를 확인합니다.</li><li><b>2교시 · API 데이터 가져오기</b> — <code>fetch()</code>로 게시글 목록을 받아 화면에 표시합니다.</li><li><b>3교시 · 상세 화면과 로딩·에러 처리</b> — 선택한 글을 불러오고, 서버와 클라이언트 컴포넌트의 역할을 알아봅니다.</li><li><b>4교시 · CSS Modules</b> — 상세 화면에 배경, 여백, 테두리를 적용합니다.</li><li><b>5교시 · Tailwind CSS와 Flexbox</b> — 게시글 목록을 카드 형태로 꾸밉니다.</li><li><b>6교시 · Grid와 반응형 웹</b> — 카드 컴포넌트를 분리하고 화면 크기에 따라 배치를 변경합니다.</li></ul>
+<h2 id="chapter-4-s2">실습 준비 · day04 폴더 만들기</h2>
+<ol start="1"><li>바탕화면의 <code>wintercamp</code> 안에 <code>day04</code> 폴더를 만드세요.</li><li>VS Code에서 <b>파일 → 폴더 열기</b>를 눌러 <code>바탕화면 → wintercamp → day04</code>를 선택하세요.</li><li>상단 메뉴에서 <b>터미널 → 새 터미널</b>을 클릭하세요. Mac에서는 <code>⌘ + J</code>로 아래쪽 패널을 열고 <b>터미널</b> 탭을 선택할 수도 있습니다.</li><li>터미널에서 <code>node -v</code>를 실행해 Node.js 버전이 나오는지 확인하세요.</li><li>코드를 수정하면 <code>⌘ + S</code> 또는 <code>Ctrl + S</code>로 저장한 뒤 실행 결과를 확인하세요.</li></ol>
+<h2 id="chapter-4-s3">1교시 · async/await로 기다렸다가 실행하기</h2>
+<h3>같이 따라 해 보기 · 실행 순서 확인하기</h3>
+<p>왼쪽 탐색기에서 <code>day04</code> 폴더 옆의 새 파일 버튼을 누르고 <code>ex01.js</code>를 만드세요. 아래 코드를 입력하고 저장한 뒤 터미널에서 <code>node ex01.js</code>를 실행하세요.</p>
+<pre><code>console.log(&quot;1. 사과 주문&quot;);
+
+setTimeout(() =&gt; {
+  console.log(&quot;2. 사과 준비 완료&quot;);
+}, 1000);
+
+console.log(&quot;3. 자리에서 기다리기&quot;);</code></pre>
+<p><code>setTimeout()</code>의 첫 번째 값은 나중에 실행할 함수입니다. 두 번째 값 <code>1000</code>은 1초를 의미합니다. 시간이 걸리는 작업을 예약하고 다음 줄을 먼저 실행할 수 있는 방식을 <b>비동기 처리</b>라고 합니다.</p>
+<p><b>실행 결과</b></p>
+<pre><code>1. 사과 주문
+3. 자리에서 기다리기
+2. 사과 준비 완료</code></pre>
+<h3>같이 따라 해 보기 · 작업이 끝날 때까지 기다리기</h3>
+<p><code>day04</code> 폴더에 <code>ex02.js</code>를 새로 만드세요. 아래 코드에서 <code>wait()</code>는 잠시 기다리는 상황을 만드는 함수입니다. 함수 안의 Promise는 지금은 그대로 작성해도 됩니다.</p>
+<pre><code>function wait() {
+  return new Promise(resolve =&gt; {
+    setTimeout(resolve, 1000);
+  });
+}
+
+async function order() {
+  console.log(&quot;1. 사과 주문&quot;);
+  await wait();
+  console.log(&quot;2. 사과 준비 완료&quot;);
+  console.log(&quot;3. 사과 받기&quot;);
+}
+
+order();</code></pre>
+<p>저장한 뒤 <code>node ex02.js</code>를 실행하세요. 이번에는 1, 2, 3 순서대로 출력됩니다.</p>
+<ul><li><code>async</code>는 함수에서 비동기 작업을 다룰 수 있도록 표시합니다.</li><li><code>await wait()</code>는 <code>wait()</code>가 돌려준 Promise가 완료될 때까지 <code>order()</code> 함수 안의 다음 줄을 기다리게 합니다.</li><li>API에서 데이터를 받을 때도 <code>await</code>로 응답을 기다립니다.</li></ul>
+<h3>스스로 해 보기 · 음료 주문</h3>
+<p><code>day04</code> 폴더에 <code>practice01.js</code>를 만들고 <code>ex02.js</code>의 코드를 복사하세요. <code>사과</code>를 <code>음료</code>로 바꾸고 기다리는 시간을 <code>2000</code>으로 변경하세요. 저장한 뒤 <code>node practice01.js</code>로 실행합니다.</p>
+<p><b>확인하기</b> <code>1. 음료 주문</code>이 나오고 약 2초 후 준비 완료와 받기 문장이 순서대로 나옵니다.</p>
+<h3>한 걸음 더 · 기다리지 않고 실행되는 코드</h3>
+<p><code>practice01.js</code> 맨 마지막 <code>order();</code> 아래에 <code>console.log(&quot;다른 주문 확인&quot;);</code>을 추가하세요. 실행 전에 이 문장이 언제 출력될지 예상해 보세요.</p>
+<details><summary>풀이 확인</summary>
+<p><code>order()</code>에서 <code>await</code>를 만나면 함수의 나머지 실행은 기다리고, 함수 바깥의 <code>다른 주문 확인</code>은 먼저 출력됩니다.</p>
+</details>
+<h2 id="chapter-4-s4">2교시 · fetch로 API 데이터 가져오기</h2>
+<h3>같이 따라 해 보기 · API 응답 직접 확인하기</h3>
+<p>오늘 사용할 JSONPlaceholder는 테스트용 게시글 데이터를 제공하는 공개 API입니다. 브라우저에서 아래 주소를 직접 열어 보세요.</p>
+<p><a href="https://jsonplaceholder.typicode.com/posts/1">게시글 한 개 확인하기</a></p>
+<p>화면에 표시된 JSON에서 <code>id</code>, <code>title</code>, <code>body</code> 값을 찾아보세요. JSON은 객체와 배열 형태로 데이터를 주고받을 때 사용하는 텍스트 형식입니다.</p>
+<p><code>day04</code>에 <code>ex03.js</code>를 만들고 아래 코드를 입력하세요.</p>
+<pre><code>async function getPost() {
+  const response = await fetch(&quot;https://jsonplaceholder.typicode.com/posts/1&quot;);
+  if (!response.ok) {
+    console.log(&quot;게시글을 가져오지 못했습니다.&quot;);
+    return;
+  }
+  const post = await response.json();
+
+  console.log(post.id);
+  console.log(post.title);
+}
+
+getPost();</code></pre>
+<p>저장하고 <code>node ex03.js</code>로 실행하세요. 첫 줄에 <code>1</code>, 두 번째 줄에 영어 게시글 제목이 나옵니다.</p>
+<ul><li><code>fetch(주소)</code>로 데이터를 요청합니다. 응답이 도착하면 <code>response</code>에 저장합니다.</li><li><code>response.ok</code>는 HTTP 요청이 성공했는지 알려 줍니다.</li><li><code>response.json()</code>은 응답의 JSON을 JavaScript 값으로 바꿉니다.</li><li><code>post.title</code>은 객체에서 제목을 꺼냅니다.</li></ul>
+<h3>스스로 해 보기 · 다른 게시글 가져오기</h3>
+<p><code>day04</code>에 <code>practice02.js</code>를 만들어 <code>ex03.js</code>의 코드를 복사하세요. 주소 마지막을 <code>/2</code>로 바꾸고 <code>console.log(post.body);</code>를 추가하세요. <code>node practice02.js</code>로 실행해 게시글 번호가 <code>2</code>이고 제목과 본문이 나오는지 확인하세요.</p>
+<h3>같이 따라 해 보기 · Next.js 프로젝트 만들기</h3>
+<p>아래 명령을 <code>day04</code> 폴더의 터미널에 입력합니다. 설치 확인 질문이 나오면 <code>y</code>를 입력하고 Enter를 누르세요.</p>
+<pre><code>npx create-next-app@latest posts-app --js --app --no-src-dir --use-npm --tailwind --eslint --no-react-compiler --disable-git --yes</code></pre>
+<p>설치가 끝나면 아래 명령을 한 줄씩 입력하고 각각 Enter를 누르세요.</p>
+<pre><code>cd posts-app
+npm run dev</code></pre>
+<p>터미널에 나온 Local 주소(보통 <code>http://localhost:3000</code>)를 브라우저에서 엽니다. 기존 프로젝트가 실행 중이라면 표시된 포트 번호를 사용하세요. 앞으로 <code>app</code>은 <code>day04 → posts-app → app</code>을 뜻합니다.</p>
+<p><code>app/page.js</code>를 열고 전체 내용을 다음 코드로 바꿔 저장하세요.</p>
+<pre><code>import Link from &quot;next/link&quot;;
+
+export default async function Home() {
+  const response = await fetch(
+    &quot;https://jsonplaceholder.typicode.com/posts&quot;
+  );
+  if (!response.ok) {
+    throw new Error(&quot;게시글을 가져오지 못했습니다.&quot;);
+  }
+  const posts = await response.json();
+
+  return (
+    &lt;main&gt;
+      &lt;h1&gt;게시글 목록&lt;/h1&gt;
+      &lt;ul&gt;
+        {posts.slice(0, 5).map(post =&gt; (
+          &lt;li key={post.id}&gt;
+            &lt;Link href={`/posts/${post.id}`}&gt;
+              {post.id}. {post.title}
+            &lt;/Link&gt;
+          &lt;/li&gt;
+        ))}
+      &lt;/ul&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<p><code>posts</code>에는 게시글 객체들이 담긴 배열이 들어 있습니다. <code>slice(0, 5)</code>로 처음 다섯 개만 가져오고 <code>map()</code>으로 화면에 표시합니다. 상세 페이지는 3교시에 만들 예정입니다. 브라우저에 번호와 영어 제목 5개가 보이면 됩니다.</p>
+<h3>한 걸음 더 · 목록 개수 바꾸기</h3>
+<p><code>slice(0, 5)</code>에서 <code>5</code>를 <code>8</code>로 바꾸세요. 저장하고 목록이 8개로 늘어나는지 확인합니다. 다음 교시를 위해 5로 되돌려 놓으세요.</p>
+<p><b>API 요청이 실패할 때</b> 브라우저에서 JSONPlaceholder 주소가 열리는지 확인하세요. 인터넷 연결이 필요한 실습입니다. API가 일시적으로 응답하지 않으면 아래 오류 화면 실습을 먼저 진행한 후 다시 시도하세요.</p>
+<h2 id="chapter-4-s5">3교시 · 게시글 상세 화면과 로딩·에러 처리</h2>
+<h3>같이 따라 해 보기 · 선택한 게시글 가져오기</h3>
+<ol start="1"><li>왼쪽 탐색기에서 <code>app</code> 폴더 아래에 <code>posts</code> 폴더를 만드세요.</li><li><code>posts</code> 안에 <code>[id]</code>라는 폴더를 만들고 그 안에 <code>page.js</code>를 생성하세요.</li><li><code>app/posts/[id]/page.js</code>에 다음 코드를 입력하세요.</li></ol>
+<pre><code>import Link from &quot;next/link&quot;;
+
+export default async function PostDetail({ params }) {
+  const { id } = await params;
+  const response = await fetch(
+    `https://jsonplaceholder.typicode.com/posts/${id}`
+  );
+  if (!response.ok) {
+    throw new Error(&quot;게시글을 가져오지 못했습니다.&quot;);
+  }
+  const post = await response.json();
+
+  return (
+    &lt;main&gt;
+      &lt;h1&gt;{post.title}&lt;/h1&gt;
+      &lt;p&gt;{post.body}&lt;/p&gt;
+      &lt;Link href=&quot;/&quot;&gt;목록으로 돌아가기&lt;/Link&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<p>메인 화면에서 첫 번째 제목을 클릭하세요. <code>/posts/1</code>로 이동하면 제목과 본문이 나옵니다. 목록으로 돌아가 두 번째 글을 클릭하면 <code>/posts/2</code>에서 다른 내용을 확인할 수 있습니다.</p>
+<h3>같이 따라 해 보기 · 서버와 클라이언트 컴포넌트</h3>
+<p>지금 만든 <code>page.js</code>는 서버에서 API 데이터를 가져오는 <b>서버 컴포넌트</b>입니다. 버튼 클릭과 상태 관리가 필요한 부분은 별도 클라이언트 컴포넌트로 만들 수 있습니다.</p>
+<p><code>app/posts/[id]</code> 폴더에 <code>LikeButton.js</code>를 만드세요.</p>
+<pre><code>&quot;use client&quot;;
+
+import { useState } from &quot;react&quot;;
+
+export default function LikeButton() {
+  const [count, setCount] = useState(0);
+
+  return (
+    &lt;button className=&quot;border p-2&quot; onClick={() =&gt; setCount(count + 1)}&gt;
+      좋아요 {count}
+    &lt;/button&gt;
+  );
+}</code></pre>
+<p><code>app/posts/[id]/page.js</code> 위쪽에 <code>import LikeButton from &quot;./LikeButton&quot;;</code>를 추가하고 본문 <code>&lt;p&gt;{post.body}&lt;/p&gt;</code> 아래에 <code>&lt;LikeButton /&gt;</code>을 넣으세요.</p>
+<p>브라우저에서 상세 화면의 좋아요 버튼을 눌러 숫자가 올라가는지 확인하세요. 이 예제의 좋아요 숫자는 페이지의 상태에 저장되며 API로 전송되지 않습니다.</p>
+<h3>스스로 해 보기 · 기다리는 화면 만들기</h3>
+<p><code>app/posts/[id]</code> 안에 <code>loading.js</code>를 만들고 아래 코드를 입력하세요.</p>
+<pre><code>export default function Loading() {
+  return &lt;p&gt;게시글을 불러오는 중입니다...&lt;/p&gt;;
+}</code></pre>
+<p><code>불러오는 중입니다...</code>를 <code>잠시만 기다려 주세요.</code>로 바꿔 보세요. 상세 페이지의 데이터를 기다리는 동안 이 화면이 사용됩니다. 인터넷이 빠르면 짧게 보이거나 바로 상세 내용이 나타날 수 있습니다.</p>
+<p><b>확실하게 확인하기</b> 상세 <code>page.js</code>의 <code>const { id } = await params;</code> 아래에 <code>await new Promise(resolve =&gt; setTimeout(resolve, 1500));</code> 한 줄을 잠시 넣고, 목록으로 돌아가 아직 열지 않은 글을 선택하세요. 로딩 문구를 관찰한 뒤 추가한 줄을 지우세요.</p>
+<h3>한 걸음 더 · 오류 화면 만들기</h3>
+<p><code>app</code> 폴더에 <code>error.js</code>를 만들고 다음 코드를 작성하세요.</p>
+<pre><code>&quot;use client&quot;;
+
+import Link from &quot;next/link&quot;;
+
+export default function Error() {
+  return (
+    &lt;main&gt;
+      &lt;h1&gt;게시글을 가져오지 못했습니다.&lt;/h1&gt;
+      &lt;Link href=&quot;/&quot;&gt;목록으로 돌아가기&lt;/Link&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<p>브라우저에서 <code>/posts/9999</code>로 접속해 보세요. 존재하지 않는 게시글에 대한 실패 응답으로 오류 화면이 표시됩니다. 목록으로 돌아간 뒤 정상 게시글도 다시 열어 보세요. 오류 화면은 네트워크 요청이나 서버 컴포넌트에서 오류가 발생했을 때에도 사용할 수 있습니다.</p>
+<h2 id="chapter-4-s6">4교시 · CSS Modules로 상세 화면 꾸미기</h2>
+<h3>같이 따라 해 보기 · CSS 파일에 스타일 작성하기</h3>
+<p><code>app/posts/[id]</code> 폴더에 <code>detail.module.css</code> 파일을 만드세요. 아래 코드를 입력하세요.</p>
+<pre><code>.card {
+  max-width: 640px;
+  margin: 32px auto;
+  padding: 24px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.body {
+  line-height: 1.8;
+  margin-bottom: 20px;
+}</code></pre>
+<div class="table"><table><tr><th>CSS 속성</th><th>적용되는 모양</th></tr><tr><td><code>padding</code></td><td>카드 안쪽 여백</td></tr><tr><td><code>margin</code></td><td>카드 바깥쪽 여백</td></tr><tr><td><code>border</code></td><td>테두리</td></tr><tr><td><code>border-radius</code></td><td>모서리 둥글기</td></tr><tr><td><code>background</code></td><td>배경색</td></tr></table></div>
+<p><code>app/posts/[id]/page.js</code> 위쪽에 다음 줄을 추가하세요.</p>
+<pre><code>import styles from &quot;./detail.module.css&quot;;</code></pre>
+<p>기존 <code>return</code> 부분을 아래 코드로 바꾸세요. 위쪽의 데이터 요청 코드와 import는 그대로 두세요.</p>
+<pre><code>return (
+  &lt;main className={styles.card}&gt;
+    &lt;h1 className={styles.title}&gt;{post.title}&lt;/h1&gt;
+    &lt;p className={styles.body}&gt;{post.body}&lt;/p&gt;
+    &lt;LikeButton /&gt;
+    &lt;div&gt;
+      &lt;Link href=&quot;/&quot;&gt;목록으로 돌아가기&lt;/Link&gt;
+    &lt;/div&gt;
+  &lt;/main&gt;
+);</code></pre>
+<p><code>styles.card</code>는 CSS 파일의 <code>.card</code>에 연결됩니다. <code>.module.css</code>를 사용하면 CSS 이름이 해당 컴포넌트에 맞게 처리되어 다른 파일의 스타일과 충돌할 가능성이 줄어듭니다.</p>
+<h3>스스로 해 보기 · 카드 모양 바꾸기</h3>
+<p><code>detail.module.css</code>에서 <code>.card</code>의 <code>background</code>를 <code>#ecfeff</code>, <code>border-radius</code>를 <code>20px</code>로 바꾸세요. 저장하고 상세 페이지의 배경색과 모서리가 달라졌는지 확인하세요.</p>
+<h3>한 걸음 더 · 제목에 강조색 넣기</h3>
+<p><code>.title</code>에 <code>color: #0369a1;</code>을 추가하고, 글자 크기를 <code>28px</code>로 바꿉니다. 브라우저 화면에서 제목과 본문의 차이를 확인하세요.</p>
+<h2 id="chapter-4-s7">5교시 · Tailwind CSS와 Flexbox</h2>
+<h3>같이 따라 해 보기 · 목록에 카드 스타일 넣기</h3>
+<p>프로젝트를 생성할 때 Tailwind CSS를 선택했습니다. <code>className</code>에 정해진 클래스 이름을 적어 스타일을 적용할 수 있습니다.</p>
+<p><code>app/page.js</code>에서 데이터 요청 코드는 두고, <code>return</code> 부분만 아래 코드로 바꾸세요.</p>
+<pre><code>return (
+  &lt;main className=&quot;max-w-4xl mx-auto p-6&quot;&gt;
+    &lt;h1 className=&quot;text-3xl font-bold mb-6&quot;&gt;게시글 목록&lt;/h1&gt;
+
+    &lt;div className=&quot;flex flex-col gap-4&quot;&gt;
+      {posts.slice(0, 5).map(post =&gt; (
+        &lt;article key={post.id} className=&quot;bg-white text-slate-900 border rounded-xl p-4&quot;&gt;
+          &lt;h2 className=&quot;text-lg font-bold&quot;&gt;{post.title}&lt;/h2&gt;
+          &lt;p className=&quot;text-slate-600 mt-2&quot;&gt;{post.body}&lt;/p&gt;
+          &lt;Link className=&quot;text-blue-600 underline&quot; href={`/posts/${post.id}`}&gt;
+            자세히 보기
+          &lt;/Link&gt;
+        &lt;/article&gt;
+      ))}
+    &lt;/div&gt;
+  &lt;/main&gt;
+);</code></pre>
+<div class="table"><table><tr><th>클래스</th><th>의미</th></tr><tr><td><code>p-4</code></td><td>안쪽 여백</td></tr><tr><td><code>mb-6</code></td><td>아래쪽 바깥 여백</td></tr><tr><td><code>rounded-xl</code></td><td>둥근 모서리</td></tr><tr><td><code>text-lg</code></td><td>글자 크기</td></tr><tr><td><code>font-bold</code></td><td>굵은 글자</td></tr><tr><td><code>flex flex-col</code></td><td>Flexbox로 세로 배치</td></tr><tr><td><code>gap-4</code></td><td>요소 사이 간격</td></tr></table></div>
+<p>메인 페이지로 이동해 게시글이 세로 카드로 나오는지 확인하세요. <b>자세히 보기</b>를 눌렀을 때 상세 화면도 열려야 합니다.</p>
+<h3>스스로 해 보기 · 카드 여백과 색상 바꾸기</h3>
+<p>카드의 <code>p-4</code>를 <code>p-6</code>으로, 상세 링크의 <code>text-blue-600</code>을 <code>text-green-600</code>으로 바꾸세요. 카드 크기와 링크 글자 색의 변화를 확인합니다.</p>
+<h3>한 걸음 더 · Flexbox로 제목과 개수 나란히 배치</h3>
+<p>현재 <code>&lt;h1&gt;...&lt;/h1&gt;</code> 줄 전체를 다음 코드로 바꾸세요.</p>
+<pre><code>&lt;div className=&quot;flex items-center justify-between mb-6&quot;&gt;
+  &lt;h1 className=&quot;text-3xl font-bold&quot;&gt;게시글 목록&lt;/h1&gt;
+  &lt;span&gt;총 {posts.slice(0, 5).length}개&lt;/span&gt;
+&lt;/div&gt;</code></pre>
+<p><code>justify-between</code>으로 제목과 개수가 양쪽에 놓입니다. <code>items-center</code>는 두 요소의 세로 위치를 맞춥니다.</p>
+<h2 id="chapter-4-s8">6교시 · Grid와 반응형 화면 만들기</h2>
+<h3>같이 따라 해 보기 · 게시글 카드 분리하기</h3>
+<p><code>app</code> 폴더에 <code>PostCard.js</code> 파일을 만들고 아래 코드를 저장하세요.</p>
+<pre><code>import Link from &quot;next/link&quot;;
+
+export default function PostCard({ post }) {
+  return (
+    &lt;article className=&quot;bg-white text-slate-900 border rounded-xl p-6&quot;&gt;
+      &lt;h2 className=&quot;text-lg font-bold&quot;&gt;{post.title}&lt;/h2&gt;
+      &lt;p className=&quot;text-slate-600 mt-2&quot;&gt;{post.body}&lt;/p&gt;
+      &lt;Link className=&quot;text-green-600 underline&quot; href={`/posts/${post.id}`}&gt;
+        자세히 보기
+      &lt;/Link&gt;
+    &lt;/article&gt;
+  );
+}</code></pre>
+<p><code>app/page.js</code>를 아래 전체 코드로 바꾸세요. 카드 모양을 <code>PostCard.js</code>에 넣었기 때문에 목록에서는 <code>PostCard</code>를 반복해서 사용하면 됩니다.</p>
+<pre><code>import PostCard from &quot;./PostCard&quot;;
+
+export default async function Home() {
+  const response = await fetch(
+    &quot;https://jsonplaceholder.typicode.com/posts&quot;
+  );
+  if (!response.ok) {
+    throw new Error(&quot;게시글을 가져오지 못했습니다.&quot;);
+  }
+  const posts = await response.json();
+  const visiblePosts = posts.slice(0, 6);
+
+  return (
+    &lt;main className=&quot;max-w-4xl mx-auto p-6&quot;&gt;
+      &lt;div className=&quot;flex items-center justify-between mb-6&quot;&gt;
+        &lt;h1 className=&quot;text-3xl font-bold&quot;&gt;게시글 목록&lt;/h1&gt;
+        &lt;span&gt;총 {visiblePosts.length}개&lt;/span&gt;
+      &lt;/div&gt;
+
+      &lt;div className=&quot;grid grid-cols-1 sm:grid-cols-2 gap-4&quot;&gt;
+        {visiblePosts.map(post =&gt; (
+          &lt;PostCard key={post.id} post={post} /&gt;
+        ))}
+      &lt;/div&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<p><code>grid</code>는 화면을 여러 칸으로 나누는 레이아웃입니다. <code>grid-cols-1</code>은 한 열, <code>sm:grid-cols-2</code>는 화면 너비가 640px 이상일 때 두 열을 의미합니다. 이렇게 화면 크기에 따라 배치가 바뀌는 것을 반응형 웹이라고 합니다.</p>
+<h3>스스로 해 보기 · 넓은 화면에서 카드 세 줄로 배치하기</h3>
+<p>목록을 감싸는 <code>&lt;div&gt;</code>의 <code>className</code>에 <code>lg:grid-cols-3</code>를 추가하세요. 브라우저 창의 너비를 조금씩 줄였다 늘려 보세요.</p>
+<details><summary>풀이 확인</summary>
+<pre><code>&lt;div className=&quot;grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4&quot;&gt;</code></pre>
+</details>
+<div class="table"><table><tr><th>화면 너비</th><th>카드 배치</th></tr><tr><td>640px 미만</td><td>한 열</td></tr><tr><td>640px 이상</td><td>두 열</td></tr><tr><td>1024px 이상</td><td>세 열</td></tr></table></div>
+<p>브라우저에서 개발자 도구를 열고 모바일 화면도 확인해 보세요. Chrome에서는 Mac <code>⌘ + Option + I</code>, Windows <code>Ctrl + Shift + I</code>로 개발자 도구를 연 뒤 휴대전화 모양의 아이콘을 클릭하면 됩니다. 창 너비를 직접 조절해도 확인할 수 있습니다.</p>
+<h3>한 걸음 더 · 하나의 컴포넌트를 수정해 전체 카드 바꾸기</h3>
+<p><code>app/PostCard.js</code>의 카드 클래스에 <code>shadow-sm</code>을 추가하세요. 카드 제목 아래에 <code>&lt;p className=&quot;text-sm text-slate-500&quot;&gt;게시글 번호 {post.id}&lt;/p&gt;</code>를 새로 넣으세요. 메인 화면에서 모든 카드에 번호와 가벼운 그림자가 생기는지 확인하세요.</p>
+<h2 id="chapter-4-s9">마무리 확인</h2>
+<ul><li><input type="checkbox" aria-label="학습 완료"> async/await를 사용해 실행 순서를 확인했습니다.</li><li><input type="checkbox" aria-label="학습 완료"> API에서 받은 게시글을 목록과 상세 화면에 표시했습니다.</li><li><input type="checkbox" aria-label="학습 완료"> 좋아요 버튼과 로딩 및 오류 화면을 만들었습니다.</li><li><input type="checkbox" aria-label="학습 완료"> CSS Modules와 Tailwind CSS로 화면을 꾸몄습니다.</li><li><input type="checkbox" aria-label="학습 완료"> 카드 컴포넌트를 분리하고 모바일과 데스크톱에서 배치가 달라지는지 확인했습니다.</li></ul>
+<h2 id="chapter-4-s10">참고 자료</h2>
+<ul><li><a href="https://jsonplaceholder.typicode.com/">JSONPlaceholder API</a></li><li><a href="https://nextjs.org/docs/app/getting-started/fetching-data">Next.js 데이터 가져오기</a></li><li><a href="https://nextjs.org/docs/app/getting-started/server-and-client-components">서버와 클라이언트 컴포넌트</a></li><li><a href="https://nextjs.org/docs/app/getting-started/css">Next.js CSS</a></li></ul></article><aside><strong>페이지 목차</strong><a href="#chapter-4-s1">오늘의 수업</a><a href="#chapter-4-s2">실습 준비 · day04 폴더 만들기</a><a href="#chapter-4-s3">1교시 · async/await로 기다렸다가 실행하기</a><a href="#chapter-4-s4">2교시 · fetch로 API 데이터 가져오기</a><a href="#chapter-4-s5">3교시 · 게시글 상세 화면과 로딩·에러 처리</a><a href="#chapter-4-s6">4교시 · CSS Modules로 상세 화면 꾸미기</a><a href="#chapter-4-s7">5교시 · Tailwind CSS와 Flexbox</a><a href="#chapter-4-s8">6교시 · Grid와 반응형 화면 만들기</a><a href="#chapter-4-s9">마무리 확인</a><a href="#chapter-4-s10">참고 자료</a></aside></div></section>
+<section id="chapter-5" hidden><div class="layout"><article><header><small>5챕터</small><h1>토이 프로젝트 구현 및 발표</h1></header><h2 id="chapter-5-s1">오늘의 수업</h2>
+<ul><li><b>1교시 · 주제 선정과 첫 화면 만들기</b> — 조별로 주제를 정하고, 객체 배열을 사용해 목록을 만듭니다.</li><li><b>2교시 · 필요한 기능 구현하기</b> — 등록, 삭제, 검색 등 주제에 맞는 기능을 만듭니다.</li><li><b>3교시 · 화면 완성 및 결과 발표</b> — 페이지를 연결하고 스타일을 적용한 뒤 완성된 프로젝트를 발표합니다.</li></ul>
+<h2 id="chapter-5-s2">실습 준비 · day05 폴더에 프로젝트 만들기</h2>
+<ol start="1"><li>바탕화면의 <code>wintercamp</code>에 <code>day05</code> 폴더를 만드세요.</li><li>VS Code에서 <b>파일 → 폴더 열기</b>를 누르고 <code>바탕화면 → wintercamp → day05</code>를 선택하세요.</li><li>상단 메뉴에서 <b>터미널 → 새 터미널</b>을 클릭하세요. Mac에서는 <code>⌘ + J</code>로 아래쪽 패널을 열고 <b>터미널</b> 탭을 선택할 수도 있습니다.</li><li>화면 아래 터미널에 다음 명령을 입력하고 Enter를 누르세요. 설치 확인 질문이 나오면 <code>y</code>를 입력하고 Enter를 누르세요.</li></ol>
+<pre><code>npx create-next-app@latest toy-project --js --app --no-src-dir --use-npm --tailwind --eslint --no-react-compiler --disable-git --yes</code></pre>
+<ol start="5"><li>설치가 끝나면 아래 명령을 한 줄씩 입력하고 각각 Enter를 누르세요.</li></ol>
+<pre><code>cd toy-project
+npm run dev</code></pre>
+<ol start="6"><li>브라우저에서 터미널에 나온 Local 주소를 여세요. 보통 <code>http://localhost:3000</code>입니다. 이미 다른 프로젝트가 실행 중이라면 터미널에 표시된 포트를 사용하세요.</li><li>코드를 수정할 때마다 <code>⌘ + S</code> 또는 <code>Ctrl + S</code>로 저장하고 브라우저에서 확인하세요.</li></ol>
+<p><b>파일 위치</b> 오늘의 <code>app</code> 폴더는 <code>wintercamp → day05 → toy-project → app</code>을 뜻합니다.</p>
+<h2 id="chapter-5-s3">1교시 · 프로젝트 주제 선정과 목록 만들기</h2>
+<h3>같이 따라 해 보기 · 주제 정하기</h3>
+<p>조별로 아래 주제 중 하나를 골라 보세요. 직접 생각한 주제로 진행해도 됩니다. 처음에는 간단한 목록과 두 가지 핵심 기능을 정하고 하나씩 구현합니다.</p>
+<div class="table"><table><tr><th>프로젝트</th><th>목록에 들어갈 데이터</th><th>구현할 기능 예시</th></tr><tr><td>할 일 관리</td><td>할 일 제목</td><td>등록, 삭제, 완료 표시</td></tr><tr><td>메모 관리</td><td>메모 제목</td><td>등록, 삭제, 검색</td></tr><tr><td>도서 검색</td><td>책 제목</td><td>목록, 제목 검색, 상세 조회</td></tr><tr><td>상품 목록</td><td>상품명</td><td>목록, 상품 검색, 상세 조회</td></tr><tr><td>학생 관리</td><td>학생 이름</td><td>등록, 목록, 상세 조회</td></tr></table></div>
+<p><b>정해 보세요</b></p>
+<ul><li>프로젝트 이름과 주제는 무엇인가요?</li><li>화면에 어떤 데이터를 보여 줄 것인가요? 예시 데이터를 세 개 적어 보세요.</li><li>조에서 어떤 기능을 구현할 것인가요? 담당할 파일과 역할을 서로 정하세요. 한 명이 진행하는 경우에는 기능을 순서대로 만들면 됩니다.</li></ul>
+<h3>같이 따라 해 보기 · 기본 화면 만들기</h3>
+<p>오늘은 메모 관리 프로젝트를 예제로 사용합니다. 주제가 다르면 제목과 데이터만 바꾸어 활용할 수 있습니다.</p>
+<p><code>app/page.js</code>의 전체 내용을 아래 코드로 바꾸어 저장하세요.</p>
+<pre><code>&quot;use client&quot;;
+
+import { useState } from &quot;react&quot;;
+
+export default function Home() {
+  const [items, setItems] = useState([
+    { id: 1, title: &quot;JavaScript 복습&quot; },
+    { id: 2, title: &quot;React 연습&quot; },
+    { id: 3, title: &quot;Next.js 실습&quot; },
+  ]);
+
+  return (
+    &lt;main&gt;
+      &lt;h1&gt;나의 메모장&lt;/h1&gt;
+      &lt;p&gt;메모 {items.length}개&lt;/p&gt;
+
+      &lt;ul&gt;
+        {items.map(item =&gt; (
+          &lt;li key={item.id}&gt;{item.title}&lt;/li&gt;
+        ))}
+      &lt;/ul&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<p>1챕터에서 배운 객체 배열을 <code>useState()</code>에 넣었습니다. <code>map()</code>이 객체 한 개마다 화면에 <code>&lt;li&gt;</code>를 만들어 줍니다. <code>items.length</code>는 현재 목록의 개수를 보여 줍니다.</p>
+<h3>스스로 해 보기 · 선택한 주제로 바꾸기</h3>
+<ol start="1"><li><code>&lt;h1&gt;</code>의 <code>나의 메모장</code>을 조에서 정한 프로젝트 이름으로 바꾸세요.</li><li><code>items</code> 배열에 있는 제목 세 개를 주제에 맞는 데이터로 바꾸세요.</li><li><code>메모 {items.length}개</code>에서 <code>메모</code>라는 글자를 주제에 맞게 수정하세요.</li><li>저장하고 브라우저에서 프로젝트 이름과 항목 세 개가 보이는지 확인하세요.</li></ol>
+<p><b>도서 검색 예시</b></p>
+<pre><code>const [items, setItems] = useState([
+  { id: 1, title: &quot;어린 왕자&quot; },
+  { id: 2, title: &quot;우주 이야기&quot; },
+  { id: 3, title: &quot;자바스크립트 입문&quot; },
+]);</code></pre>
+<h3>한 걸음 더 · 목록을 별도 파일로 분리하기</h3>
+<p>VS Code 왼쪽 탐색기에서 <code>app</code> 폴더를 선택하고 새 파일 버튼을 눌러 <code>ItemList.js</code>를 만드세요. 아래 코드를 넣고 저장합니다.</p>
+<pre><code>export default function ItemList({ items }) {
+  return (
+    &lt;ul&gt;
+      {items.map(item =&gt; (
+        &lt;li key={item.id}&gt;{item.title}&lt;/li&gt;
+      ))}
+    &lt;/ul&gt;
+  );
+}</code></pre>
+<p><code>app/page.js</code>에서 <code>import { useState } from &quot;react&quot;;</code> 아래에 <code>import ItemList from &quot;./ItemList&quot;;</code>를 추가하세요. 기존 <code>&lt;ul&gt;</code>부터 <code>&lt;/ul&gt;</code>까지를 <code>&lt;ItemList items={items} /&gt;</code>로 바꾸세요.</p>
+<p>저장했을 때 목록이 이전과 똑같이 보이면 성공입니다. 다음 교시에서는 이 <code>ItemList.js</code>를 사용합니다. 아직 분리하지 않았다면 위 단계를 완료한 뒤 다음 교시로 넘어가세요.</p>
+<h2 id="chapter-5-s4">2교시 · 등록, 삭제, 검색 기능 구현하기</h2>
+<h3>같이 따라 해 보기 · 새 항목 등록하기</h3>
+<p><code>app/page.js</code>에서 <code>items</code> 상태 바로 아래에 입력값 상태를 추가하세요.</p>
+<pre><code>const [text, setText] = useState(&quot;&quot;);</code></pre>
+<p>그 아래, <code>return</code> 위에 등록 함수를 추가하세요.</p>
+<pre><code>function addItem(event) {
+  event.preventDefault();
+
+  if (text.trim() === &quot;&quot;) {
+    return;
+  }
+
+  const newItem = {
+    id: crypto.randomUUID(),
+    title: text,
+  };
+
+  setItems([...items, newItem]);
+  setText(&quot;&quot;);
+}</code></pre>
+<p>새 객체에는 다른 항목과 구분할 수 있는 고유한 <code>id</code>와 입력한 <code>title</code>이 들어갑니다. <code>...items</code>로 기존 항목을 펼치고 새 객체를 뒤에 추가한 배열을 만듭니다.</p>
+<p><code>return</code> 안에서 개수를 보여 주는 <code>&lt;p&gt;</code> 바로 아래에 다음 입력 폼을 추가하세요.</p>
+<pre><code>&lt;form onSubmit={addItem}&gt;
+  &lt;input
+    className=&quot;border p-2&quot;
+    value={text}
+    onChange={event =&gt; setText(event.target.value)}
+    placeholder=&quot;새 항목을 입력하세요&quot;
+  /&gt;
+  &lt;button className=&quot;border p-2&quot; type=&quot;submit&quot;&gt;등록&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+<p>저장하고 브라우저에서 새 제목을 입력해 등록하세요. 목록과 개수가 늘어나고 입력창이 비워져야 합니다. 공백만 입력했을 때는 등록되지 않습니다.</p>
+<h3>스스로 해 보기 · 검색 기능 추가</h3>
+<ol start="1"><li><code>app/page.js</code>의 <code>text</code> 상태 아래에 검색어를 저장할 상태를 추가하세요.</li></ol>
+<pre><code>const [keyword, setKeyword] = useState(&quot;&quot;);</code></pre>
+<ol start="2"><li><code>return</code> 위에 다음 코드를 추가하세요. <code>includes()</code>에 어떤 값이 들어가야 하는지 생각해 보세요.</li></ol>
+<pre><code>const results = items.filter(item =&gt; item.title.includes(/* 빈칸 */));</code></pre>
+<ol start="3"><li><code>return</code> 안에서 등록 폼 바로 아래에 검색창을 추가하세요.</li></ol>
+<pre><code>&lt;input
+  className=&quot;border p-2&quot;
+  value={keyword}
+  onChange={event =&gt; setKeyword(event.target.value)}
+  placeholder=&quot;검색어를 입력하세요&quot;
+/&gt;</code></pre>
+<ol start="4"><li><code>&lt;ItemList items={items} /&gt;</code>에서 <code>items={items}</code> 부분을 <code>items={results}</code>로 바꾸세요. 화면에 검색 결과가 나오는지 확인하세요.</li></ol>
+<details><summary>풀이 확인</summary>
+<pre><code>const results = items.filter(item =&gt; item.title.includes(keyword));</code></pre>
+</details>
+<p><b>성공 기준</b> 처음에는 모든 항목이 보이고, 검색어를 입력하면 제목에 해당 글자가 포함된 항목만 보입니다. 검색어를 지우면 전체 목록이 돌아옵니다.</p>
+<h3>한 걸음 더 · 항목 삭제하기</h3>
+<p><code>app/page.js</code>의 <code>addItem</code> 함수 아래에 다음 함수를 추가하세요.</p>
+<pre><code>function removeItem(id) {
+  setItems(items.filter(item =&gt; item.id !== id));
+}</code></pre>
+<p>기존 <code>&lt;ItemList items={results} /&gt;</code>를 아래처럼 바꾸세요. <code>removeItem</code> 함수도 props로 전달합니다.</p>
+<pre><code>&lt;ItemList items={results} onRemove={removeItem} /&gt;</code></pre>
+<p><code>app/ItemList.js</code> 전체를 아래 코드로 바꾸세요.</p>
+<pre><code>export default function ItemList({ items, onRemove }) {
+  return (
+    &lt;ul&gt;
+      {items.map(item =&gt; (
+        &lt;li key={item.id}&gt;
+          {item.title}
+          &lt;button
+            className=&quot;border px-2 ml-2&quot;
+            onClick={() =&gt; onRemove(item.id)}
+          &gt;
+            삭제
+          &lt;/button&gt;
+        &lt;/li&gt;
+      ))}
+    &lt;/ul&gt;
+  );
+}</code></pre>
+<p>삭제 버튼을 눌렀을 때 해당 항목만 목록에서 사라지는지 확인하세요. 검색 중에 항목을 삭제하고 검색어를 지워도 삭제한 항목이 돌아오지 않아야 합니다. <code>id</code>를 전달하므로 검색된 목록에서도 올바른 항목을 찾아 삭제할 수 있습니다.</p>
+<p><b>주제에 맞는 기능 더하기</b> 기본 등록·검색·삭제 기능을 완성한 팀은 선택한 주제에 맞는 기능을 하나 추가해 보세요.</p>
+<ul><li>할 일 관리: 항목에 <code>done</code> 값을 넣고 완료 여부 표시하기</li><li>도서·상품 목록: 링크를 만들어 상세 정보 화면 열기</li><li>학생 관리: 학년이나 학과를 데이터에 추가해서 표시하기</li></ul>
+<h2 id="chapter-5-s5">3교시 · 화면 꾸미기와 프로젝트 발표</h2>
+<h3>같이 따라 해 보기 · 프로젝트 소개 페이지 만들기</h3>
+<p>VS Code 왼쪽 탐색기에서 <code>app</code> 안에 <code>about</code> 폴더를 만들고 그 안에 <code>page.js</code> 파일을 만드세요.</p>
+<pre><code>import Link from &quot;next/link&quot;;
+
+export default function About() {
+  return (
+    &lt;main className=&quot;max-w-xl mx-auto p-6&quot;&gt;
+      &lt;h1 className=&quot;text-2xl font-bold mb-4&quot;&gt;프로젝트 소개&lt;/h1&gt;
+      &lt;p&gt;우리가 만든 메모 관리 웹사이트입니다.&lt;/p&gt;
+      &lt;p&gt;작성한 내용을 등록하고 검색할 수 있습니다.&lt;/p&gt;
+      &lt;Link href=&quot;/&quot; className=&quot;text-blue-600 underline&quot;&gt;
+        메인으로 돌아가기
+      &lt;/Link&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+<p><code>app/page.js</code>의 import 부분에 <code>import Link from &quot;next/link&quot;;</code>를 추가하세요. 메인 제목 아래에 다음 줄도 넣으세요.</p>
+<pre><code>&lt;Link href=&quot;/about&quot; className=&quot;text-blue-600 underline&quot;&gt;프로젝트 소개&lt;/Link&gt;</code></pre>
+<p>소개 링크를 눌러 소개 페이지로 이동하고, 다시 돌아오는 링크까지 확인하세요. 소개 문구는 조에서 정한 프로젝트에 맞게 바꾸세요. 이 예제에서는 메인 화면의 상태가 다시 생성되면 초기 데이터로 돌아갈 수 있습니다.</p>
+<h3>같이 따라 해 보기 · Tailwind CSS로 디자인 꾸미기</h3>
+<p><code>app/page.js</code>의 <code>&lt;main&gt;</code>과 <code>&lt;h1&gt;</code>의 여는 태그에 아래 스타일을 적용해 보세요. 기존 프로젝트 이름은 유지하세요.</p>
+<pre><code>&lt;main className=&quot;max-w-3xl mx-auto p-6 space-y-4&quot;&gt;
+&lt;h1 className=&quot;text-3xl font-bold&quot;&gt;나의 메모장&lt;/h1&gt;</code></pre>
+<p>위 코드는 적용할 태그 두 개의 예시입니다. 기존 <code>&lt;/main&gt;</code>과 나머지 화면 코드는 그대로 둡니다. 등록 버튼의 <code>className</code>을 아래 값으로 바꾸면 버튼에 색상이 들어갑니다.</p>
+<pre><code>className=&quot;bg-blue-600 text-white rounded-lg px-4 py-2&quot;</code></pre>
+<p><code>app/ItemList.js</code>에서 <code>&lt;ul&gt;</code>의 여는 태그를 다음 코드로 바꾸세요.</p>
+<pre><code>&lt;ul className=&quot;grid grid-cols-1 sm:grid-cols-2 gap-3&quot;&gt;</code></pre>
+<p><code>&lt;li key={item.id}&gt;</code>의 여는 태그를 아래 코드로 바꿉니다.</p>
+<pre><code>&lt;li key={item.id} className=&quot;bg-white text-slate-900 border rounded-xl p-4&quot;&gt;</code></pre>
+<p>브라우저에서 카드가 좁은 화면에서는 한 열, 넓은 화면에서는 두 열로 표시되는지 확인합니다. 등록·검색·삭제도 다시 실행하세요.</p>
+<h3>스스로 해 보기 · 우리 팀만의 디자인</h3>
+<p>조별로 아래 중 두 가지 이상을 변경해 보세요.</p>
+<ul><li>제목 크기와 강조 색상</li><li>등록 버튼의 색상과 모서리</li><li>카드 여백과 그림자</li><li>소개 페이지 문구</li><li>프로젝트 주제에 맞는 초기 데이터</li></ul>
+<p><b>확인하기</b> 브라우저 창을 줄였을 때 글자나 버튼이 화면 밖으로 잘리지 않는지 확인하세요. 코드 수정 후 오류가 발생하면 터미널의 오류 메시지를 읽고 마지막으로 수정한 줄부터 확인하세요.</p>
+<h3>한 걸음 더 · 검색 결과가 없을 때 안내하기</h3>
+<p><code>app/page.js</code>에서 <code>&lt;ItemList items={results} onRemove={removeItem} /&gt;</code> 위에 다음 줄을 추가하세요.</p>
+<pre><code>{results.length === 0 &amp;&amp; &lt;p&gt;검색 결과가 없습니다.&lt;/p&gt;}</code></pre>
+<p>검색되지 않는 글자를 입력하여 안내 문구가 나타나는지 확인하세요. 검색어를 지우면 안내 문구가 사라져야 합니다. 삭제 기능을 추가하지 않은 경우에도 <code>&lt;ItemList&gt;</code> 위에 같은 코드를 넣으면 됩니다.</p>
+<h2 id="chapter-5-s6">최종 기능 점검</h2>
+<ul><li><input type="checkbox" aria-label="학습 완료"> 프로젝트가 <code>npm run dev</code>로 실행됩니다.</li><li><input type="checkbox" aria-label="학습 완료"> 주제에 맞는 제목과 데이터 목록이 표시됩니다.</li><li><input type="checkbox" aria-label="학습 완료"> 등록·삭제·검색 중 두 가지 이상의 기능을 사용할 수 있습니다.</li><li><input type="checkbox" aria-label="학습 완료"> 메인 페이지와 소개 또는 상세 페이지를 이동할 수 있습니다.</li><li><input type="checkbox" aria-label="학습 완료"> 컴포넌트를 별도 파일로 나누었습니다.</li><li><input type="checkbox" aria-label="학습 완료"> 좁은 화면과 넓은 화면에서 카드 배치를 확인했습니다.</li></ul>
+<h2 id="chapter-5-s7">결과 발표</h2>
+<p>조별로 완성한 프로젝트를 직접 실행해 보여 주세요. 발표 자료를 따로 만들 필요는 없습니다. 브라우저와 VS Code를 함께 보여 주면서 아래 내용을 설명하세요.</p>
+<ol start="1"><li>프로젝트 이름과 주제를 소개합니다.</li><li>조에서 구현한 기능 두 가지 이상을 직접 실행합니다.</li><li><code>app/page.js</code>, 목록 컴포넌트 파일에서 구현한 기능의 코드 위치를 보여 줍니다.</li><li>구현하면서 어려웠던 점과 해결한 방법을 이야기합니다.</li><li>팀 활동이라면 각자 맡은 부분을 짧게 설명합니다.</li></ol>
+<p><b>마지막 확인</b> 오늘 만든 프로젝트는 브라우저의 React 상태에 데이터를 보관하는 학습용 웹사이트입니다. 새로고침 후에도 데이터를 계속 보관하려면 저장 기능을 추가해야 합니다.</p>
+<h2 id="chapter-5-s8">참고 자료</h2>
+<ul><li><a href="https://react.dev/learn/managing-state">React 상태 관리</a></li><li><a href="https://nextjs.org/learn">Next.js Learn</a></li><li><a href="https://tailwindcss.com/docs">Tailwind CSS</a></li></ul></article><aside><strong>페이지 목차</strong><a href="#chapter-5-s1">오늘의 수업</a><a href="#chapter-5-s2">실습 준비 · day05 폴더에 프로젝트 만들기</a><a href="#chapter-5-s3">1교시 · 프로젝트 주제 선정과 목록 만들기</a><a href="#chapter-5-s4">2교시 · 등록, 삭제, 검색 기능 구현하기</a><a href="#chapter-5-s5">3교시 · 화면 꾸미기와 프로젝트 발표</a><a href="#chapter-5-s6">최종 기능 점검</a><a href="#chapter-5-s7">결과 발표</a><a href="#chapter-5-s8">참고 자료</a></aside></div></section></main><script>
+function showChapter(){
+ const target=document.getElementById(location.hash.slice(1));
+ const panel=target?.closest('section')||document.getElementById('chapter-1');
+ document.querySelectorAll('main > section').forEach(section=>section.hidden=section!==panel);
+ document.querySelectorAll('nav a').forEach(link=>{
+  if(link.hash==='#'+panel.id)link.setAttribute('aria-current','page');
+  else link.removeAttribute('aria-current');
+ });
+ if(target&&target!==panel)target.scrollIntoView();else window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',showChapter);
+document.querySelector('nav').addEventListener('click',event=>{if(event.target.hash===location.hash){event.preventDefault();showChapter()}});
+showChapter();
+</script></body></html>
